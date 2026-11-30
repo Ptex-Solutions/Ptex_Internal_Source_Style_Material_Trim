@@ -1,0 +1,35 @@
+{
+	"ExtendedFieldList": [
+		{
+			"XMLELEMENTNAME": "Material Coating / Lamination",
+			"APIFIELDNAME": "4b80da55-3045-4d88-a589-aba517968868",
+			"FIELDTYPE": "CheckBox"
+		},
+		{
+			"XMLELEMENTNAME": "Material Greige Surcharge",
+			"APIFIELDNAME": "9fe00f7c-03ec-4a9a-8972-08201255080a",
+			"FIELDTYPE": "Text"
+		},
+		{
+			"XMLELEMENTNAME": "Material Dying/Printing Surcharge",
+			"APIFIELDNAME": "053d92ba-1c10-427a-a29e-d38e97354134",
+			"FIELDTYPE": "Text"
+		},
+		{
+			"XMLELEMENTNAME": "Material Stock Qty of Greige",
+			"APIFIELDNAME": "c3ed5102-498c-43f9-9fb2-b4d3d720e193",
+			"FIELDTYPE": "CheckBox"
+		},
+		{
+			"XMLELEMENTNAME": "Material Supplier Quality Code",
+			"APIFIELDNAME": "4e7ae139-2823-4b3c-8d6d-5440bb415b20",
+			"FIELDTYPE": "Text"
+		},
+		{
+			"XMLELEMENTNAME": "Material Sustainable",
+			"APIFIELDNAME": "f41614a5-4e2b-43ce-89c3-69eb45116df2",
+			"FIELDTYPE": "CheckBox"
+		
+		}
+	]
+}

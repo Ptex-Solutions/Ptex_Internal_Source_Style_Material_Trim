@@ -1,0 +1,10 @@
+
+ File Name:<Material_Import_Template2.xlsx> Error/Warning: Json file not created for Row Number:[2] and Column [Waste %] because Value should be Numeric   Time:-11-07-2022 1:12:45 PM
+
+File Name : <Material_Import_Template2.xlsx>  Error/Warning: A column named 'Placement' already belongs to this DataTable. File has failedTime:-11-07-2022 5:42:06 PM
+
+ File Name:<Material_Import_Template.xlsx> Error: Json file not created for Row Number:[2] and Column [Supplier] because supplier is blank or empty  Time:-13-07-2022 6:14:02 PM
+
+ File Name:<Material_Import_Template.xlsx> Error: Json file not created for Row Number:[2] and Column [Supplier] because supplier is blank or empty  Time:-13-07-2022 7:37:18 PM
+
+ File Name:<Material_Import_Template.xlsx> Error/Warning: Json file not created for Number:[KS0001] Row Number:[2] and Column [Numeric Value 1] because Value should be Numeric   Time:-14-07-2022 6:18:04 PM

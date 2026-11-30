@@ -1,0 +1,853 @@
+{
+  "StyleInboundInfo": {
+    "fieldValues": [
+      {
+        "FieldName": "StyleNumber",
+        "Value": "Test_2"
+      },
+      {
+        "FieldName": "Season",
+        "Value": "S2024"
+      },
+      {
+        "FieldName": "Brand",
+        "Value": "Crossline"
+      },
+      {
+        "FieldName": "Division",
+        "Value": "Knit"
+      },
+      {
+        "FieldName": "Collection",
+        "Value": ""
+      },
+      {
+        "FieldName": "Name",
+        "Value": "CLSK-004-24 Option -1"
+      },
+      {
+        "FieldName": "Status",
+        "Value": "Design"
+      },
+      {
+        "FieldName": "Category",
+        "Value": "Body"
+      },
+      {
+        "FieldName": "SubCategory",
+        "Value": "Regular"
+      },
+      {
+        "FieldName": "SubSubCategory",
+        "Value": ""
+      },
+      {
+        "FieldName": "Gender",
+        "Value": "Women"
+      },
+      {
+        "FieldName": "Theme",
+        "Value": ""
+      },
+      {
+        "FieldName": "Deliveries",
+        "Value": ""
+      },
+      {
+        "FieldName": "Packing",
+        "Value": ""
+      },
+      {
+        "FieldName": "UOM",
+        "Value": "PCS"
+      },
+      {
+        "FieldName": "CountryofOrigin",
+        "Value": ""
+      },
+      {
+        "FieldName": "HTSCode",
+        "Value": ""
+      },
+      {
+        "FieldName": "AltProductCode",
+        "Value": ""
+      },
+      {
+        "FieldName": "Country",
+        "Value": ""
+      },
+      {
+        "FieldName": "Region",
+        "Value": ""
+      },
+      {
+        "FieldName": "Channel",
+        "Value": ""
+      },
+      {
+        "FieldName": "ItemType",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField1",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField2",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField3",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField4",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField8",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField9",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField10",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField11",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField12",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField13",
+        "Value": ""
+      },
+      {
+        "FieldName": "MarketField1",
+        "Value": ""
+      },
+      {
+        "FieldName": "MarketField2",
+        "Value": ""
+      },
+      {
+        "FieldName": "MarketField3",
+        "Value": ""
+      },
+      {
+        "FieldName": "MarketField4",
+        "Value": ""
+      },
+      {
+        "FieldName": "MarketField5",
+        "Value": ""
+      },
+      {
+        "FieldName": "FreeField1",
+        "Value": ""
+      },
+      {
+        "FieldName": "FreeField2",
+        "Value": ""
+      },
+      {
+        "FieldName": "FreeField3",
+        "Value": ""
+      },
+      {
+        "FieldName": "FreeField4",
+        "Value": ""
+      },
+      {
+        "FieldName": "Description",
+        "Value": ""
+      },
+      {
+        "FieldName": "SeasonManaged",
+        "Value": ""
+      },
+      {
+        "FieldName": "DiscreteItem",
+        "Value": ""
+      },
+      {
+        "FieldName": "Carryover",
+        "Value": ""
+      },
+      {
+        "FieldName": "Mapvaluefromcosting",
+        "Value": ""
+      },
+      {
+        "FieldName": "WholeSalePriceMargin",
+        "Value": 0
+      },
+      {
+        "FieldName": "WholesalePrice",
+        "Value": 0
+      },
+      {
+        "FieldName": "WholesalePriceCurrency",
+        "Value": ""
+      },
+      {
+        "FieldName": "RetailPriceMargin",
+        "Value": 0
+      },
+      {
+        "FieldName": "RetailPrice",
+        "Value": 0
+      },
+      {
+        "FieldName": "RetailPricecurrency",
+        "Value": ""
+      },
+      {
+        "FieldName": "Notes",
+        "Value": ""
+      },
+      {
+        "FieldName": "NumericValue1",
+        "Value": 0
+      },
+      {
+        "FieldName": "NumericValue2",
+        "Value": 0
+      },
+      {
+        "FieldName": "StylePatternNumber",
+        "Value": ""
+      },
+      {
+        "FieldName": "PatternSpec#",
+        "Value": ""
+      },
+      {
+        "FieldName": "MarkerSpec#",
+        "Value": ""
+      },
+      {
+        "FieldName": "Designer",
+        "Value": ""
+      },
+      {
+        "FieldName": "MaterialCoordinator",
+        "Value": ""
+      },
+      {
+        "FieldName": "TechnicalDesigner",
+        "Value": ""
+      },
+      {
+        "FieldName": "TrimSpecialist",
+        "Value": ""
+      },
+      {
+        "FieldName": "ProductSpecialist",
+        "Value": ""
+      },
+      {
+        "FieldName": "Merchandiser/Buyer",
+        "Value": ""
+      },
+      {
+        "FieldName": "Responsible",
+        "Value": ""
+      },
+      {
+        "FieldName": "CreatedBy",
+        "Value": ""
+      },
+      {
+        "FieldName": "ModifiedBy",
+        "Value": ""
+      },
+      {
+        "FieldName": "CreateDate",
+        "Value": ""
+      },
+      {
+        "FieldName": "LastModified",
+        "Value": ""
+      },
+      {
+        "FieldName": "Quantity",
+        "Value": 0
+      },
+      {
+        "FieldName": "Date3",
+        "Value": ""
+      },
+      {
+        "FieldName": "Date4",
+        "Value": ""
+      },
+      {
+        "FieldName": "Ex-factoryDate",
+        "Value": ""
+      },
+      {
+        "FieldName": "RetailIn-Storedate",
+        "Value": ""
+      },
+      {
+        "FieldName": "IsSetAsMainSupplier",
+        "Value": true
+      },
+      {
+        "FieldName": "Preferred/MainSupplier",
+        "Value": "Knit Sample Section"
+      },
+      {
+        "FieldName": "Agent",
+        "Value": ""
+      },
+      {
+        "FieldName": "Purchase Price",
+        "Value": 0
+      },
+      {
+        "FieldName": "Purchase Price Currency",
+        "Value": ""
+      },
+      {
+        "FieldName": "Cost Price",
+        "Value": 0
+      },
+      {
+        "FieldName": "Cost Price Currency",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField5",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField6",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField7",
+        "Value": ""
+      }
+    ],
+    "subEntities": [
+      {
+        "subEntity": "StyleSuppliers",
+        "fieldValues": [
+          {
+            "FieldName": "SupplierCode",
+            "Value": "Knit Sample Section"
+          },
+          {
+            "FieldName": "Agent",
+            "Value": ""
+          },
+          {
+            "FieldName": "Purchase Price",
+            "Value": 0
+          },
+          {
+            "FieldName": "Purchase Price Currency",
+            "Value": ""
+          },
+          {
+            "FieldName": "Cost Price",
+            "Value": 0
+          },
+          {
+            "FieldName": "Cost Price Currency",
+            "Value": ""
+          }
+        ]
+      }
+    ]
+  },
+  "StyleOverview2": {
+    "subEntities": []
+  },
+  "StyleCharacteristics": [],
+  "StyleColorway": [
+    {
+      "Code": "3001",
+      "FieldValues": [
+        {
+          "FieldName": "Main",
+          "Value": "Yes"
+        },
+        {
+          "FieldName": "Code",
+          "Value": "3001"
+        },
+        {
+          "FieldName": "Name",
+          "Value": "RED"
+        },
+        {
+          "FieldName": "Description",
+          "Value": "BBBB"
+        },
+        {
+          "FieldName": "Type",
+          "Value": ""
+        },
+        {
+          "FieldName": "Status",
+          "Value": "design"
+        },
+        {
+          "FieldName": "Pantone",
+          "Value": "645"
+        },
+        {
+          "FieldName": "NRF",
+          "Value": "g6hhh"
+        },
+        {
+          "FieldName": "Deliveries",
+          "Value": "D2"
+        },
+        {
+          "FieldName": "Supplier",
+          "Value": ""
+        },
+        {
+          "FieldName": "Quantity",
+          "Value": 0
+        },
+        {
+          "FieldName": "Shade",
+          "Value": ""
+        },
+        {
+          "FieldName": "SubType",
+          "Value": ""
+        },
+        {
+          "FieldName": "ColorFamily",
+          "Value": ""
+        },
+        {
+          "FieldName": "ERPColorCode",
+          "Value": ""
+        },
+        {
+          "FieldName": "AltColorName",
+          "Value": ""
+        },
+        {
+          "FieldName": "StyleColorNumber",
+          "Value": ""
+        },
+        {
+          "FieldName": "StyleColorStatus",
+          "Value": ""
+        },
+        {
+          "FieldName": "MinimumQuantity",
+          "Value": ""
+        },
+        {
+          "FieldName": "MinimumQuantityUOM",
+          "Value": ""
+        },
+        {
+          "FieldName": "FreeField1",
+          "Value": ""
+        },
+        {
+          "FieldName": "FreeField2",
+          "Value": ""
+        },
+        {
+          "FieldName": "FreeField3",
+          "Value": ""
+        },
+        {
+          "FieldName": "FreeField4",
+          "Value": ""
+        },
+        {
+          "FieldName": "FreeField5",
+          "Value": ""
+        },
+        {
+          "FieldName": "Theme",
+          "Value": ""
+        },
+        {
+          "FieldName": "Packing",
+          "Value": ""
+        },
+        {
+          "FieldName": "UserDefined8",
+          "Value": ""
+        },
+        {
+          "FieldName": "UserDefined12",
+          "Value": ""
+        },
+        {
+          "FieldName": "UserDefined13",
+          "Value": ""
+        },
+        {
+          "FieldName": "Channel",
+          "Value": ""
+        },
+        {
+          "FieldName": "MarketField1",
+          "Value": ""
+        },
+        {
+          "FieldName": "Date3",
+          "Value": ""
+        },
+        {
+          "FieldName": "Date4",
+          "Value": ""
+        },
+        {
+          "FieldName": "ColorwaysUDF1",
+          "Value": ""
+        },
+        {
+          "FieldName": "ColorwaysUDF2",
+          "Value": ""
+        },
+        {
+          "FieldName": "ColorwaysUDF3",
+          "Value": ""
+        },
+        {
+          "FieldName": "ColorwaysUDF4",
+          "Value": ""
+        },
+        {
+          "FieldName": "ColorwaysUDF5",
+          "Value": ""
+        },
+        {
+          "FieldName": "ColorwaysUDF6",
+          "Value": ""
+        },
+        {
+          "FieldName": "ColorwaysUDF7",
+          "Value": ""
+        },
+        {
+          "FieldName": "NumericF1",
+          "Value": ""
+        },
+        {
+          "FieldName": "NumericF2",
+          "Value": ""
+        },
+        {
+          "FieldName": "NumericF3",
+          "Value": ""
+        },
+        {
+          "FieldName": "FreeField6",
+          "Value": ""
+        },
+        {
+          "FieldName": "FreeField7",
+          "Value": ""
+        }
+      ],
+      "colorContent": []
+    }
+  ],
+  "StyleSizeRanges": [
+    {
+      "FieldValues": [
+        {
+          "FieldName": "Size Range",
+          "Value": "EU XXS - XXL"
+        }
+      ],
+      "SubEntities": [
+        {
+          "subEntity": "StyleSizes",
+          "fieldValues": [
+            {
+              "FieldName": "SizeCode",
+              "Value": "M"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "StyleMeasurement": [],
+  "StyleMeasurementSamples": [],
+  "StyleBOM": [
+    {
+      "FieldValues": [
+        {
+          "FieldName": "IsMain",
+          "Value": "Yes"
+        },
+        {
+          "FieldName": "Name",
+          "Value": "Final Version"
+        },
+        {
+          "FieldName": "Status",
+          "Value": "Design"
+        },
+        {
+          "FieldName": "BOOVersion",
+          "Value": "Version 1"
+        },
+        {
+          "FieldName": "Notes",
+          "Value": ""
+        }
+      ],
+      "subEntities": [
+        {
+          "subEntity": "BOMLine",
+          "fieldValues": [
+            {
+              "FieldName": "Cost Indicator",
+              "Value": "Yes"
+            },
+            {
+              "FieldName": "Main",
+              "Value": "Yes"
+            },
+            {
+              "FieldName": "Number",
+              "Value": "KF-2481"
+            },
+            {
+              "FieldName": "Name",
+              "Value": "K/Single Jersey- 95%Viscose 5%Elastane"
+            },
+            {
+              "FieldName": "Description",
+              "Value": ""
+            },
+            {
+              "FieldName": "Composition Indicator",
+              "Value": ""
+            },
+            {
+              "FieldName": "Notes",
+              "Value": ""
+            },
+            {
+              "FieldName": "Component Type",
+              "Value": ""
+            },
+            {
+              "FieldName": "Main Category",
+              "Value": ""
+            },
+            {
+              "FieldName": "Category Group",
+              "Value": ""
+            },
+            {
+              "FieldName": "Category",
+              "Value": ""
+            },
+            {
+              "FieldName": "BOM Line Status",
+              "Value": ""
+            },
+            {
+              "FieldName": "Placement",
+              "Value": ""
+            },
+            {
+              "FieldName": "Composition",
+              "Value": ""
+            },
+            {
+              "FieldName": "Certificate",
+              "Value": ""
+            },
+            {
+              "FieldName": "Style Size Range",
+              "Value": ""
+            },
+            {
+              "FieldName": "Style Size Code",
+              "Value": ""
+            },
+            {
+              "FieldName": "Component Size Range",
+              "Value": ""
+            },
+            {
+              "FieldName": "Component Size Code",
+              "Value": ""
+            },
+            {
+              "FieldName": "Style Color Code",
+              "Value": ","
+            },
+            {
+              "FieldName": "Operation",
+              "Value": ""
+            },
+            {
+              "FieldName": "Supplier",
+              "Value": ""
+            },
+            {
+              "FieldName": "Status",
+              "Value": ""
+            },
+            {
+              "FieldName": "Quantity",
+              "Value": ""
+            },
+            {
+              "FieldName": "Quantity UOM",
+              "Value": ""
+            },
+            {
+              "FieldName": "Cost Price",
+              "Value": ""
+            },
+            {
+              "FieldName": "Waste %",
+              "Value": ""
+            },
+            {
+              "FieldName": "Currency",
+              "Value": ""
+            },
+            {
+              "FieldName": "Purchase Price",
+              "Value": ""
+            },
+            {
+              "FieldName": "Construction",
+              "Value": ""
+            },
+            {
+              "FieldName": "Part",
+              "Value": ""
+            },
+            {
+              "FieldName": "Weight",
+              "Value": ""
+            },
+            {
+              "FieldName": "Weight UOM",
+              "Value": ""
+            }
+          ],
+          "subEntities": []
+        }
+      ]
+    }
+  ],
+  "StyleCareAndContent": [],
+  "StyleCosting": {
+    "FieldValues": [],
+    "subEntities": []
+  },
+  "StyleSampleRequests": [
+    {
+      "FieldValues": [
+        {
+          "FieldName": "Size Range",
+          "Value": "EU XXS - XXL"
+        },
+        {
+          "FieldName": "Request ID",
+          "Value": "345"
+        },
+        {
+          "FieldName": "Status",
+          "Value": "In Progress"
+        },
+        {
+          "FieldName": "Request For",
+          "Value": "Style"
+        },
+        {
+          "FieldName": "Request Type",
+          "Value": "Sample"
+        },
+        {
+          "FieldName": "Request Sub Type",
+          "Value": "3D Sample"
+        },
+        {
+          "FieldName": "Iteration",
+          "Value": "1"
+        },
+        {
+          "FieldName": "Request Date",
+          "Value": "09/26/2023"
+        },
+        {
+          "FieldName": "Due Date",
+          "Value": "09/30/2023"
+        },
+        {
+          "FieldName": "Supplier",
+          "Value": "Knit Sample Section"
+        },
+        {
+          "FieldName": "Notes",
+          "Value": "2223"
+        },
+        {
+          "FieldName": "PO Number",
+          "Value": "WFX-SO-23552"
+        },
+        {
+          "FieldName": "Reason Code",
+          "Value": ""
+        }
+      ],
+      "subEntities": [
+        {
+          "subEntity": "RequestVal",
+          "fieldValues": [
+            {
+              "FieldName": "Request ID",
+              "Value": "345"
+            },
+            {
+              "FieldName": "Color Name",
+              "Value": "RED"
+            },
+            {
+              "FieldName": "Size",
+              "Value": "M"
+            },
+            {
+              "FieldName": "Quantity",
+              "Value": "4"
+            },
+            {
+              "FieldName": "UDF1",
+              "Value": "1"
+            },
+            {
+              "FieldName": "Status",
+              "Value": "In Progress"
+            }
+          ],
+          "subEntities": []
+        }
+      ]
+    }
+  ]
+}

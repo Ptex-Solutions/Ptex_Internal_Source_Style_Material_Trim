@@ -1,0 +1,35 @@
+{
+	"ExtendedFieldList": [
+		{
+			"XMLELEMENTNAME": "Ext1",
+			"APIFIELDNAME": "50ade206-effb-42e4-96c5-8fe3390f77bd",
+			"FIELDTYPE": "Text"
+		},
+		{
+			"XMLELEMENTNAME": "Ext2",
+			"APIFIELDNAME": "04eee766-95fb-41e7-9e4d-ea645eafa298",
+			"FIELDTYPE": "Number"
+		},
+		{
+			"XMLELEMENTNAME": "Ext3",
+			"APIFIELDNAME": "e0e8eefe-c86f-4383-9dd1-a19c034266ea",
+			"FIELDTYPE": "Date"
+		},
+		{
+			"XMLELEMENTNAME": "EXT4",
+			"APIFIELDNAME": "cc8077f9-cb3a-460a-b611-11edc01f9970",
+			"FIELDTYPE": "DropDown"
+		},
+		{
+			"XMLELEMENTNAME": "EXT5",
+			"APIFIELDNAME": "8a95050c-5cda-4db4-8fdc-fbaa1ff90df3",
+			"FIELDTYPE": "CheckBox"
+		},
+		{
+			"XMLELEMENTNAME": "Additional Details",
+			"APIFIELDNAME": "b2c81e99-8eff-4c6e-8112-c8aaafd7155a",
+			"FIELDTYPE": "Text"
+		}
+		
+	]
+}

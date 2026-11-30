@@ -1,0 +1,2 @@
+
+ File Name:<Material_Import_Template.xlsx> Error/Warning: Json file not created for Material Number:[KS0001] and Row Number:[2] and Column [Numeric Value 1] because Value should be Numeric   Time:-14-07-2022 6:37:14 PM

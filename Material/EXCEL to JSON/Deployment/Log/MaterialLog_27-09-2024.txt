@@ -1,0 +1,6 @@
+
+File Name : <DCO-060_Material_Import_Template_V2.xlsx>  Error/Warning: Could not find a part of the path 'C:\Sajal Backup 150923\Odata2 issue\INT.MAT.CR.CLD.4278_V4.2\ASP\EXCEL to JSON\Deployment\JsonFolder\MaterialImport_DCO-060_Material_Import_Template_V2_xlsx_2_L01669T26_2024-09-27-12-41-10-478.json'. File has failedTime:-27-09-2024 12:41:10
+
+ File Name : <Material_Import_Template.xlsx> Error/Warning: File has failed due to incorrect file format Time:-27-09-2024 12:44:22
+
+File Name : <DCO-060_Material_Import_Template_V2.xlsx>  Error/Warning: Could not find a part of the path 'C:\Sajal Backup 150923\Odata2 issue\INT.MAT.CR.CLD.4278_V4.2\ASP\EXCEL to JSON\Deployment\JsonFolder\MaterialImport_DCO-060_Material_Import_Template_V2_xlsx_2_SKBM01_2024-09-27-12-45-36-030.json'. File has failedTime:-27-09-2024 12:45:36

@@ -1,0 +1,1157 @@
+{
+  "material": {
+    "fieldslist": [
+      {
+        "colpostion": 0,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Number",
+        "jsonfieldName": "MaterialCode"
+      },
+      {
+        "colpostion": 1,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Season",
+        "jsonfieldName": "Season"
+      },
+      {
+        "colpostion": 2,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Name",
+        "jsonfieldName": "MaterialName"
+      },
+      {
+        "colpostion": 3,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Brand",
+        "jsonfieldName": "Brand"
+      },
+      {
+        "colpostion": 4,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Description",
+        "jsonfieldName": "Description"
+      },
+      {
+        "colpostion": 5,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Division",
+        "jsonfieldName": "Division"
+      },
+      {
+        "colpostion": 6,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Status",
+        "jsonfieldName": "Status"
+      },
+      {
+        "colpostion": 7,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Deliveries",
+        "jsonfieldName": "Deliveries"
+      },
+      {
+        "colpostion": 8,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Main Category",
+        "jsonfieldName": "MainCategory"
+      },
+      {
+        "colpostion": 9,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Category",
+        "jsonfieldName": "Category"
+      },
+      {
+        "colpostion": 10,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Category Group",
+        "jsonfieldName": "CategoryGroup"
+      },
+      {
+        "colpostion": 11,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Material Type",
+        "jsonfieldName": "MaterialType"
+      },
+      {
+        "colpostion": 12,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Quantity UOM",
+        "jsonfieldName": "QuantityUOM"
+      },
+      {
+        "colpostion": 13,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "User Defined Field 1",
+        "jsonfieldName": "UserDefinedField1"
+      },
+      {
+        "colpostion": 14,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "User Defined Field 2",
+        "jsonfieldName": "UserDefinedField2"
+      },
+      {
+        "colpostion": 15,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "User Defined Field 4",
+        "jsonfieldName": "UserDefinedField4"
+      },
+      {
+        "colpostion": 16,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "User Defined Field 5",
+        "jsonfieldName": "UserDefinedField5"
+      },
+      {
+        "colpostion": 17,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "User Defined Field 6",
+        "jsonfieldName": "UserDefinedField6"
+      },
+      {
+        "colpostion": 18,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "User Defined Field 7",
+        "jsonfieldName": "UserDefinedField7"
+      },
+      {
+        "colpostion": 19,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "User Defined Field 8",
+        "jsonfieldName": "UserDefinedField8"
+      },
+      {
+        "colpostion": 20,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "User Defined Field 9",
+        "jsonfieldName": "UserDefinedField9"
+      },
+      {
+        "colpostion": 21,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "User Defined Field 10",
+        "jsonfieldName": "UserDefinedField10"
+      },
+      {
+        "colpostion": 22,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "User Defined Field 11",
+        "jsonfieldName": "UserDefinedField11"
+      },
+      {
+        "colpostion": 23,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "User Defined Field 12",
+        "jsonfieldName": "UserDefinedField12"
+      },
+      {
+        "colpostion": 24,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "User Defined Field13",
+        "jsonfieldName": "UserDefinedField13"
+      },
+      {
+        "colpostion": 25,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "User Defined Field 14",
+        "jsonfieldName": "UserDefinedField14"
+      },
+      {
+        "colpostion": 26,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "User Defined Field 15",
+        "jsonfieldName": "UserDefinedField15"
+      },
+      {
+        "colpostion": 27,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "User Defined Field 16",
+        "jsonfieldName": "UserDefinedField16"
+      },
+      {
+        "colpostion": 28,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "User Defined Field 17",
+        "jsonfieldName": "UserDefinedField17"
+      },
+      {
+        "colpostion": 29,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Free Field 1",
+        "jsonfieldName": "FreeField1"
+      },
+      {
+        "colpostion": 30,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Free Field 2",
+        "jsonfieldName": "FreeField2"
+      },
+      {
+        "colpostion": 31,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Free Field 3",
+        "jsonfieldName": "FreeField3"
+      },
+      {
+        "colpostion": 32,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Free Field 4",
+        "jsonfieldName": "FreeField4"
+      },
+      {
+        "colpostion": 33,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Mill",
+        "jsonfieldName": "Mill"
+      },
+      {
+        "colpostion": 34,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Placement",
+        "jsonfieldName": "Placement"
+      },
+      {
+        "colpostion": 35,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Item Type",
+        "jsonfieldName": "ItemType"
+      },
+      {
+        "colpostion": 36,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Waste %",
+        "jsonfieldName": "Waste%"
+      },
+      {
+        "colpostion": 37,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Finish",
+        "jsonfieldName": "Finish"
+      },
+      {
+        "colpostion": 38,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Certificate",
+        "jsonfieldName": "Certificate"
+      },
+      {
+        "colpostion": 39,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Critical Material",
+        "jsonfieldName": "CriticalMaterial"
+      },
+      {
+        "colpostion": 40,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Chemical Warning",
+        "jsonfieldName": "ChemicalWarning"
+      },
+      {
+        "colpostion": 41,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Discrete Item",
+        "jsonfieldName": "DiscreteItem"
+      },
+      {
+        "colpostion": 42,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "HTS Code",
+        "jsonfieldName": "HTSCode"
+      },
+      {
+        "colpostion": 43, //52
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Date Field 1",
+        "jsonfieldName": "DateField1"
+      },
+      {
+        "colpostion": 44,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Date Field 2",
+        "jsonfieldName": "DateField2"
+      },
+      {
+        "colpostion": 45,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Notes",
+        "jsonfieldName": "Notes"
+      },
+      {
+        "colpostion": 46,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Template Item",
+        "jsonfieldName": "TemplateItem"
+      },
+      {
+        "colpostion": 47,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Numeric Value 1",
+        "jsonfieldName": "NumericValue1"
+      },
+      {
+        "colpostion": 48,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Designer",
+        "jsonfieldName": "Designer"
+      },
+      {
+        "colpostion": 49,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Colorist",
+        "jsonfieldName": "Colorist"
+      },
+
+      {
+        "colpostion": 50,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Raw Material Manager",
+        "jsonfieldName": "RawMaterialManager"
+      },
+      {
+        "colpostion": 51,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Responsible",
+        "jsonfieldName": "Responsible"
+      },
+      {
+        "colpostion": 52, //61
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Created By",
+        "jsonfieldName": "CreatedBy"
+      },
+      {
+        "colpostion": 53,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Modified By",
+        "jsonfieldName": "ModifiedBy"
+      },
+      {
+        "colpostion": 54,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Create Date",
+        "jsonfieldName": "CreateDate"
+      },
+      {
+        "colpostion": 55,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Last Modified",
+        "jsonfieldName": "LastModified"
+      },
+      {
+        "colpostion": 56, //65
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Component 1 %",
+        "jsonfieldName": "Component1"
+      },
+      {
+        "colpostion": 57,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Type 1",
+        "jsonfieldName": "ComponentType1"
+      },
+      {
+        "colpostion": 58,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Layer",
+        "jsonfieldName": "Layer1"
+      },
+      {
+        "colpostion": 59,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Component 2 %",
+        "jsonfieldName": "Component2"
+      },
+      {
+        "colpostion": 60,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Type 2",
+        "jsonfieldName": "ComponentType2"
+      },
+      {
+        "colpostion": 61,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Layer",
+        "jsonfieldName": "Layer2"
+      },
+      {
+        "colpostion": 62,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Component 3 %",
+        "jsonfieldName": "Component3"
+      },
+      {
+        "colpostion": 63,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Type 3",
+        "jsonfieldName": "ComponentType3"
+      },
+      {
+        "colpostion": 64,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Layer",
+        "jsonfieldName": "Layer3"
+      },
+      {
+        "colpostion": 65,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Component 4 %",
+        "jsonfieldName": "Component4"
+      },
+      {
+        "colpostion": 66,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Type 4",
+        "jsonfieldName": "ComponentType4"
+      },
+      {
+        "colpostion": 67,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Layer",
+        "jsonfieldName": "Layer4"
+      },
+      {
+        "colpostion": 68,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Component 5 %",
+        "jsonfieldName": "Component5"
+      },
+      {
+        "colpostion": 69,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Type 5",
+        "jsonfieldName": "ComponentType5"
+      },
+      {
+        "colpostion": 70,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Layer",
+        "jsonfieldName": "Layer5"
+      },
+      {
+        "colpostion": 71,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Component 6 %",
+        "jsonfieldName": "Component6"
+      },
+      {
+        "colpostion": 72,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Type 6",
+        "jsonfieldName": "ComponentType6"
+      },
+      {
+        "colpostion": 73,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Layer",
+        "jsonfieldName": "Layer6"
+      },
+      {
+        "colpostion": 74,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Component 7 %",
+        "jsonfieldName": "Component7"
+      },
+      {
+        "colpostion": 75,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Type 7",
+        "jsonfieldName": "ComponentType7"
+      },
+      {
+        "colpostion": 76,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Layer",
+        "jsonfieldName": "Layer7"
+      },
+      {
+        "colpostion": 77,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Supplier",
+        "jsonfieldName": "MainSupplier"
+      },
+      {
+        "colpostion": 78,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Agent",
+        "jsonfieldName": "Agent"
+      },
+      {
+        "colpostion": 79,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "User Defined Field 3",
+        "jsonfieldName": "UserDefinedField3"
+      },
+      {
+        "colpostion": 80,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Price UOM",
+        "jsonfieldName": "PriceUOMId"
+      },
+      {
+        "colpostion": 81,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Purchase Price",
+        "jsonfieldName": "PurcPrice"
+      },
+      {
+        "colpostion": 82,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Purchase Price Currency",
+        "jsonfieldName": "PurcCurrId"
+      },
+      {
+        "colpostion": 83,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Lead Time",
+        "jsonfieldName": "LeadTime"
+      },
+      {
+        "colpostion": 84,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Lead Time UOM",
+        "jsonfieldName": "LeadTimeUOMId"
+      },
+      {
+        "colpostion": 85,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Country of Origin",
+        "jsonfieldName": "CountryId"
+      },
+      {
+        "colpostion": 86,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Min Order Qty",
+        "jsonfieldName": "MinOrdQty"
+      },
+      {
+        "colpostion": 87,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Min. Order Qty UOM",
+        "jsonfieldName": "MinOrdQtyUOMId"
+      },
+      {
+        "colpostion": 88,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Minimum Order Quantity Per Color",
+        "jsonfieldName": "MinOrdQtyPerColor"
+      },
+      {
+        "colpostion": 89,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Min. Order Qty/Color UOM",
+        "jsonfieldName": "MinOrdQtyPerColorUOMId"
+      },
+      {
+        "colpostion": 90,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Sample Minimum Qty",
+        "jsonfieldName": "SampMinQty"
+      },
+      {
+        "colpostion": 91,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Sample Minimum Qty UOM",
+        "jsonfieldName": "SampMinQtyUOMId"
+      },
+      {
+        "colpostion": 92,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Sample Price",
+        "jsonfieldName": "SampPrice"
+      },
+      {
+        "colpostion": 93,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "Sample Price Currency",
+        "jsonfieldName": "SampPriceCurrId"
+      },
+      {
+        "colpostion": 94,
+        "sheet": "1",
+        "jsonsection": "overview",
+        "excelfieldName": "UOM",
+        "jsonfieldName": "UOMId"
+      },
+      {
+        "colpostion": 0,
+        "sheet": "2",
+        "jsonsection": "supplier",
+        "excelfieldName": "Number",
+        "jsonfieldName": "MaterialCode"
+      },
+      {
+        "colpostion": 1,
+        "sheet": "2",
+        "jsonsection": "supplier",
+        "excelfieldName": "Supplier",
+        "jsonfieldName": "Code"
+      },
+      {
+        "colpostion": 2,
+        "sheet": "2",
+        "jsonsection": "supplier",
+        "excelfieldName": "User Defined Field 3",
+        "jsonfieldName": "UserDefinedField3"
+      },
+      {
+        "colpostion": 3,
+        "sheet": "2",
+        "jsonsection": "supplier",
+        "excelfieldName": "Sample Minimum Qty",
+        "jsonfieldName": "SampMinQty"
+      },
+      {
+        "colpostion": 4,
+        "sheet": "2",
+        "jsonsection": "supplier",
+        "excelfieldName": "Sample Minimum Qty UOM",
+        "jsonfieldName": "SampMinQtyUOMId"
+      },
+      {
+        "colpostion": 5,
+        "sheet": "2",
+        "jsonsection": "supplier",
+        "excelfieldName": "Sample Price",
+        "jsonfieldName": "SampPrice"
+      },
+      {
+        "colpostion": 6,
+        "sheet": "2",
+        "jsonsection": "supplier",
+        "excelfieldName": "Sample Price Currency",
+        "jsonfieldName": "SampPriceCurrId"
+      },
+      {
+        "colpostion": 7,
+        "sheet": "2",
+        "jsonsection": "supplier",
+        "excelfieldName": "UOM",
+        "jsonfieldName": "UOMId"
+      },
+      {
+        "colpostion": 8,
+        "sheet": "2",
+        "jsonsection": "supplier",
+        "excelfieldName": "Price UOM",
+        "jsonfieldName": "PriceUOMId"
+      },
+      {
+        "colpostion": 9,
+        "sheet": "2",
+        "jsonsection": "supplier",
+        "excelfieldName": "Purchase Price",
+        "jsonfieldName": "PurcPrice"
+      },
+      {
+        "colpostion": 10,
+        "sheet": "2",
+        "jsonsection": "supplier",
+        "excelfieldName": "Purchase Price Currency",
+        "jsonfieldName": "PurcCurrId"
+      },
+      {
+        "colpostion": 11,
+        "sheet": "2",
+        "jsonsection": "supplier",
+        "excelfieldName": "Minimum Order Qty",
+        "jsonfieldName": "MinOrdQty"
+      },
+      {
+        "colpostion": 12,
+        "sheet": "2",
+        "jsonsection": "supplier",
+        "excelfieldName": "Minimum Order Qty UOM",
+        "jsonfieldName": "MinOrdQtyUOMId"
+      },
+      {
+        "colpostion": 13,
+        "sheet": "2",
+        "jsonsection": "supplier",
+        "excelfieldName": "Minimum Order Qty per Color",
+        "jsonfieldName": "MinOrdQtyPerColor"
+      },
+      {
+        "colpostion": 14,
+        "sheet": "2",
+        "jsonsection": "supplier",
+        "excelfieldName": "Minimum Order Qty per Color UOM",
+        "jsonfieldName": "MinOrdQtyPerColorUOMId"
+      },
+      {
+        "colpostion": 15,
+        "sheet": "2",
+        "jsonsection": "supplier",
+        "excelfieldName": "Lead Time",
+        "jsonfieldName": "LeadTime"
+      },
+      {
+        "colpostion": 16,
+        "sheet": "2",
+        "jsonsection": "supplier",
+        "excelfieldName": "Lead Time UOM",
+        "jsonfieldName": "LeadTimeUOMId"
+      },
+      {
+        "colpostion": 17,
+        "sheet": "2",
+        "jsonsection": "supplier",
+        "excelfieldName": "Country",
+        "jsonfieldName": "CountryId"
+      },
+      {
+        "colpostion": 18,
+        "sheet": "2",
+        "jsonsection": "supplier",
+        "excelfieldName": "Agent",
+        "jsonfieldName": "Agent"
+      },
+      {
+        "colpostion": 0,
+        "sheet": "3",
+        "jsonsection": "Extended Fields",
+        "excelfieldName": "Number",
+        "jsonfieldName": "Number"
+      },
+      {
+        "colpostion": 1,
+        "sheet": "3",
+        "jsonsection": "Extended Fields",
+        "excelfieldName": "Field Name",
+        "jsonfieldName": "FieldName"
+      },
+      {
+        "colpostion": 2,
+        "sheet": "3",
+        "jsonsection": "Extended Fields",
+        "excelfieldName": "Field Value",
+        "jsonfieldName": "FieldValue"
+      },
+      {
+        "colpostion": 0,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Number",
+        "jsonfieldName": "MaterialCode"
+      },
+      {
+        "colpostion": 1,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Courses",
+        "jsonfieldName": "Courses"
+      },
+      {
+        "colpostion": 2,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Wales",
+        "jsonfieldName": "Wales"
+      },
+      {
+        "colpostion": 3,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Gauge",
+        "jsonfieldName": "Gauge"
+      },
+      {
+        "colpostion": 4,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Shrinkage Width",
+        "jsonfieldName": "ShrinkageWidth"
+      },
+      {
+        "colpostion": 5,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Shrinkage Length",
+        "jsonfieldName": "ShrinkageLength"
+      },
+      {
+        "colpostion": 6,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Warp Count",
+        "jsonfieldName": "WarpCount"
+      },
+      {
+        "colpostion": 7,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Warp Yarn Type",
+        "jsonfieldName": "WarpYarnType"
+      },
+      {
+        "colpostion": 8,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Weft Count",
+        "jsonfieldName": "WeftCount"
+      },
+      {
+        "colpostion": 9,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Weft Yarn Type",
+        "jsonfieldName": "WeftYarnType"
+      },
+      {
+        "colpostion": 10,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Width / Unit",
+        "jsonfieldName": "Width/Unit"
+      },
+      {
+        "colpostion": 11,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Width / Unit UOM",
+        "jsonfieldName": "Width/Unit UOM"
+      },
+      {
+        "colpostion": 12,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Cuttable Width/Unit",
+        "jsonfieldName": "CuttableWidth/Unit"
+      },
+      {
+        "colpostion": 13,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Cuttable Width/Unit UOM",
+        "jsonfieldName": "CuttableWidth/Unit UOM"
+      },
+      {
+        "colpostion": 14,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Weight / Unit",
+        "jsonfieldName": "Weight/Unit"
+      },
+      {
+        "colpostion": 15,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Weight / Unit UOM",
+        "jsonfieldName": "Weight/Unit UOM"
+      },
+      {
+        "colpostion": 16,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Before Wash Net Weight",
+        "jsonfieldName": "BeforeWashNetWeight"
+      },
+      {
+        "colpostion": 17,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Before Wash Net Weight UOM",
+        "jsonfieldName": "BeforeWashNetWeightUOM"
+      },
+      {
+        "colpostion": 18,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "After Wash Net Weight",
+        "jsonfieldName": "AfterWashNetWeight"
+      },
+      {
+        "colpostion": 19,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "After Wash Net Weight UOM",
+        "jsonfieldName": "AfterWashNetWeightUOM"
+      },
+      {
+        "colpostion": 20,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Repeat Height/Unit",
+        "jsonfieldName": "Repeat Height/Unit"
+      },
+      {
+        "colpostion": 21,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Repeat Height/Unit UOM",
+        "jsonfieldName": "RepeatHeight/UnitUOM"
+      },
+      {
+        "colpostion": 22,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Repeat Width/Unit",
+        "jsonfieldName": "RepeatWidth/Unit"
+      },
+      {
+        "colpostion": 23,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Repeat Width/Unit UOM",
+        "jsonfieldName": "RepeatWidth/UnitUOM"
+      },
+      {
+        "colpostion": 24,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Construction",
+        "jsonfieldName": "Construction"
+      },
+      {
+        "colpostion": 25,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Finish",
+        "jsonfieldName": "Finish"
+      },
+      {
+        "colpostion": 26,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Yarn Size",
+        "jsonfieldName": "YarnSize"
+      },
+      {
+        "colpostion": 27,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Yarn Size-Fill",
+        "jsonfieldName": "YarnSize-Fill"
+      },
+      {
+        "colpostion": 28,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Yarn Type",
+        "jsonfieldName": "YarnType"
+      },
+      {
+        "colpostion": 29,
+        "sheet": "4",
+        "jsonsection": "Construction",
+        "excelfieldName": "Yarn Dyeing Method",
+        "jsonfieldName": "YarnDyeingMethod"
+      },
+      {
+        "colpostion": 0,
+        "sheet": "5",
+        "jsonsection": "Color",
+        "excelfieldName": "Number",
+        "jsonfieldName": "Number"
+      },
+      {
+        "colpostion": 1,
+        "sheet": "5",
+        "jsonsection": "Color",
+        "excelfieldName": "Main",
+        "jsonfieldName": "Main"
+      },
+      {
+        "colpostion": 2,
+        "sheet": "5",
+        "jsonsection": "Color",
+        "excelfieldName": "Code",
+        "jsonfieldName": "Code"
+      },
+      {
+        "colpostion": 3,
+        "sheet": "5",
+        "jsonsection": "Color",
+        "excelfieldName": "Name",
+        "jsonfieldName": "Name"
+      },
+      {
+        "colpostion": 4,
+        "sheet": "5",
+        "jsonsection": "Color",
+        "excelfieldName": "Description",
+        "jsonfieldName": "Description"
+      },
+      {
+        "colpostion": 5,
+        "sheet": "5",
+        "jsonsection": "Color",
+        "excelfieldName": "Type",
+        "jsonfieldName": "Type"
+      },
+      {
+        "colpostion": 6,
+        "sheet": "5",
+        "jsonsection": "Color",
+        "excelfieldName": "Status",
+        "jsonfieldName": "Status"
+      },
+      {
+        "colpostion": 7,
+        "sheet": "5",
+        "jsonsection": "Color",
+        "excelfieldName": "Pantone",
+        "jsonfieldName": "Pantone"
+      },
+      {
+        "colpostion": 8,
+        "sheet": "5",
+        "jsonsection": "Color",
+        "excelfieldName": "NRF",
+        "jsonfieldName": "NRF"
+      },
+      {
+        "colpostion": 9,
+        "sheet": "5",
+        "jsonsection": "Color",
+        "excelfieldName": "Shade",
+        "jsonfieldName": "Shade"
+      },
+      {
+        "colpostion": 10,
+        "sheet": "5",
+        "jsonsection": "Color",
+        "excelfieldName": "Sub Type",
+        "jsonfieldName": "SubType"
+      },
+      {
+        "colpostion": 11,
+        "sheet": "5",
+        "jsonsection": "Color",
+        "excelfieldName": "Color Family",
+        "jsonfieldName": "ColorFamily"
+      },
+      {
+        "colpostion": 12,
+        "sheet": "5",
+        "jsonsection": "Color",
+        "excelfieldName": "Season",
+        "jsonfieldName": "Season"
+      },
+      {
+        "colpostion": 13,
+        "sheet": "5",
+        "jsonsection": "Color",
+        "excelfieldName": "ERP Color Code",
+        "jsonfieldName": "ERPColorCode"
+      },
+      {
+        "colpostion": 14,
+        "sheet": "5",
+        "jsonsection": "Color",
+        "excelfieldName": "Alt. Color Name",
+        "jsonfieldName": "Alt.ColorName"
+      },
+
+      {
+        "colpostion": 0,
+        "sheet": "6",
+        "jsonsection": "Care",
+        "excelfieldName": "Number",
+        "jsonfieldName": "Number"
+      },
+      {
+        "colpostion": 1,
+        "sheet": "6",
+        "jsonsection": "Care",
+        "excelfieldName": "Care Code",
+        "jsonfieldName": "CareCode"
+      }
+
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+
+ File Name:<DCO-060_Material_Import_Template_V2.xlsx> Error/Warning: Json file not created for Material Number:[Text] and Row Number:[2] and Column [Waste %] because Value should be Numeric   Time:-1/20/25 12:03:08 PM
+
+File Name : <DCO-060_Material_Import_Template_V2.xlsx>  Error/Warning: The string was not recognized as a valid DateTime. There is an unknown word starting at index 0. File has failedTime:-1/20/25 12:03:08 PM
+
+ File Name:<DCO-060_Material_Import_Template_V2.xlsx> Error/Warning: Json file not created for Material Number:[Text] and Row Number:[2] and Column [Waste %] because Value should be Numeric   Time:-1/20/25 12:04:21 PM
+
+File Name : <DCO-060_Material_Import_Template_V2.xlsx>  Error/Warning: The string was not recognized as a valid DateTime. There is an unknown word starting at index 0. File has failedTime:-1/20/25 12:04:21 PM
+
+ File Name:<DCO-060_Material_Import_Template_V9.xlsx> Error: Json file not created for Material Number [SKBM001] and Row Number:[2] as Color Code is mandatory in Color sheet Time:-1/20/25 12:35:09 PM
+
+ File Name:<DCO-060_Material_Import_Template_V9.xlsx> Error: Json file not created for Material Number [SKBM001] and Row Number:[2] as Color Name is mandatory in Color sheet Time:-1/20/25 12:35:09 PM

@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Ravi\\INTERNAL\\IMPORT\\TRIM IMPORT\\INT.TRM.CR.CLD.4277_V2_09\\ASP\\Json_To_PLM\\FullSource\\TrimInbound\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{14217569-3EF0-455A-94F0-52A90B25018D}|TrimInbound\\TrimInbound.csproj|C:\\Ravi\\INTERNAL\\IMPORT\\TRIM IMPORT\\INT.TRM.CR.CLD.4277_V2_09\\ASP\\Json_To_PLM\\FullSource\\TrimInbound\\triminbound\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{14217569-3EF0-455A-94F0-52A90B25018D}|TrimInbound\\TrimInbound.csproj|solutionrelative:triminbound\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14217569-3EF0-455A-94F0-52A90B25018D}|TrimInbound\\TrimInbound.csproj|c:\\ravi\\internal\\import\\trim import\\int.trm.cr.cld.4277_v2_09\\asp\\json_to_plm\\fullsource\\triminbound\\triminbound\\triminforequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14217569-3EF0-455A-94F0-52A90B25018D}|TrimInbound\\TrimInbound.csproj|solutionrelative:triminbound\\triminforequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ADA3B12-B279-466E-8676-61A6F2B93E3E}|..\\..\\..\\..\\..\\..\\..\\..\\ION Files\\IONAPICL\\IONAPICL\\ProductDevelopmentCL\\ProductDevelopmentCL.csproj|c:\\ravi\\ion files\\ionapicl\\ionapicl\\productdevelopmentcl\\trimoverview\\save\\request\\trimoverviewsaverequestroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14217569-3EF0-455A-94F0-52A90B25018D}|TrimInbound\\TrimInbound.csproj|C:\\Ravi\\INTERNAL\\IMPORT\\TRIM IMPORT\\INT.TRM.CR.CLD.4277_V2_09\\ASP\\Json_To_PLM\\FullSource\\TrimInbound\\triminbound\\updatetriminforequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14217569-3EF0-455A-94F0-52A90B25018D}|TrimInbound\\TrimInbound.csproj|solutionrelative:triminbound\\updatetriminforequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14217569-3EF0-455A-94F0-52A90B25018D}|TrimInbound\\TrimInbound.csproj|C:\\Ravi\\INTERNAL\\IMPORT\\TRIM IMPORT\\INT.TRM.CR.CLD.4277_V2_09\\ASP\\Json_To_PLM\\FullSource\\TrimInbound\\triminbound\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14217569-3EF0-455A-94F0-52A90B25018D}|TrimInbound\\TrimInbound.csproj|solutionrelative:triminbound\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TrimOverviewSaveRequestRoot.cs",
+              "DocumentMoniker": "C:\\Ravi\\ION Files\\IONAPICL\\IONAPICL\\ProductDevelopmentCL\\TrimOverview\\Save\\Request\\TrimOverviewSaveRequestRoot.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\..\\ION Files\\IONAPICL\\IONAPICL\\ProductDevelopmentCL\\TrimOverview\\Save\\Request\\TrimOverviewSaveRequestRoot.cs",
+              "ToolTip": "C:\\Ravi\\ION Files\\IONAPICL\\IONAPICL\\ProductDevelopmentCL\\TrimOverview\\Save\\Request\\TrimOverviewSaveRequestRoot.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\ION Files\\IONAPICL\\IONAPICL\\ProductDevelopmentCL\\TrimOverview\\Save\\Request\\TrimOverviewSaveRequestRoot.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wBIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-27T04:23:54.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrimInfoRequestPayload.cs",
+              "DocumentMoniker": "C:\\Ravi\\INTERNAL\\IMPORT\\TRIM IMPORT\\INT.TRM.CR.CLD.4277_V2_09\\ASP\\Json_To_PLM\\FullSource\\TrimInbound\\TrimInbound\\TrimInfoRequestPayload.cs",
+              "RelativeDocumentMoniker": "TrimInbound\\TrimInfoRequestPayload.cs",
+              "ToolTip": "C:\\Ravi\\INTERNAL\\IMPORT\\TRIM IMPORT\\INT.TRM.CR.CLD.4277_V2_09\\ASP\\Json_To_PLM\\FullSource\\TrimInbound\\TrimInbound\\TrimInfoRequestPayload.cs",
+              "RelativeToolTip": "TrimInbound\\TrimInfoRequestPayload.cs",
+              "ViewState": "AgIAABkOAAAAAAAAAAArwCcPAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-26T09:55:19.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Ravi\\INTERNAL\\IMPORT\\TRIM IMPORT\\INT.TRM.CR.CLD.4277_V2_09\\ASP\\Json_To_PLM\\FullSource\\TrimInbound\\TrimInbound\\App.config",
+              "RelativeDocumentMoniker": "TrimInbound\\App.config",
+              "ToolTip": "C:\\Ravi\\INTERNAL\\IMPORT\\TRIM IMPORT\\INT.TRM.CR.CLD.4277_V2_09\\ASP\\Json_To_PLM\\FullSource\\TrimInbound\\TrimInbound\\App.config",
+              "RelativeToolTip": "TrimInbound\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAACCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-08-13T09:01:23.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UpdateTrimInfoRequestPayload.cs",
+              "DocumentMoniker": "C:\\Ravi\\INTERNAL\\IMPORT\\TRIM IMPORT\\INT.TRM.CR.CLD.4277_V2_09\\ASP\\Json_To_PLM\\FullSource\\TrimInbound\\TrimInbound\\UpdateTrimInfoRequestPayload.cs",
+              "RelativeDocumentMoniker": "TrimInbound\\UpdateTrimInfoRequestPayload.cs",
+              "ToolTip": "C:\\Ravi\\INTERNAL\\IMPORT\\TRIM IMPORT\\INT.TRM.CR.CLD.4277_V2_09\\ASP\\Json_To_PLM\\FullSource\\TrimInbound\\TrimInbound\\UpdateTrimInfoRequestPayload.cs",
+              "RelativeToolTip": "TrimInbound\\UpdateTrimInfoRequestPayload.cs",
+              "ViewState": "AgIAADkHAAAAAAAAAAAUwAMIAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T07:09:01.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Ravi\\INTERNAL\\IMPORT\\TRIM IMPORT\\INT.TRM.CR.CLD.4277_V2_09\\ASP\\Json_To_PLM\\FullSource\\TrimInbound\\TrimInbound\\Program.cs",
+              "RelativeDocumentMoniker": "TrimInbound\\Program.cs",
+              "ToolTip": "C:\\Ravi\\INTERNAL\\IMPORT\\TRIM IMPORT\\INT.TRM.CR.CLD.4277_V2_09\\ASP\\Json_To_PLM\\FullSource\\TrimInbound\\TrimInbound\\Program.cs",
+              "RelativeToolTip": "TrimInbound\\Program.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAiwN0AAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T06:57:18.453Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

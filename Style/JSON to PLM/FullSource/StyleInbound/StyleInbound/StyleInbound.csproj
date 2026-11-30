@@ -1,0 +1,155 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>StyleInbound</RootNamespace>
+    <AssemblyName>StyleInbound</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CommonCL, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\ION\GIT ION\FashionPLMAPICL\CommonCL\bin\Debug\CommonCL.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentCL, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\ION\GIT ION\FashionPLMAPICL\DocumentCL\bin\Debug\DocumentCL.dll</HintPath>
+    </Reference>
+    <Reference Include="ExecuteAPICL, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\ION\GIT ION\FashionPLMAPICL\ExecuteAPICL\bin\Debug\ExecuteAPICL.dll</HintPath>
+    </Reference>
+    <Reference Include="LibraryCL, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\ION\GIT ION\FashionPLMAPICL\LibraryCL\bin\Debug\LibraryCL.dll</HintPath>
+    </Reference>
+    <Reference Include="LibraryMapperCL, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\ION\GIT ION\FashionPLMAPICL\LibraryMapperCL\bin\Debug\LibraryMapperCL.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="ProductDevelopmentCL, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\ION\GIT ION\FashionPLMAPICL\ProductDevelopmentCL\bin\Debug\ProductDevelopmentCL.dll</HintPath>
+    </Reference>
+    <Reference Include="SecurityCL, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\ION\GIT ION\FashionPLMAPICL\SecurityCL\bin\Debug\SecurityCL.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+    <Reference Include="ViewCL, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\ION\GIT ION\FashionPLMAPICL\ViewCL\bin\Debug\ViewCL.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CreateMeasurementJSONFromExcel.cs" />
+    <Compile Include="DataDictionaryClass.cs" />
+    <Compile Include="DecimalToFractionConversion.cs" />
+    <Compile Include="DecimalToMetricConversionClass.cs" />
+    <Compile Include="EnumCollections.cs" />
+    <Compile Include="ExtendedFieldInboundClasses\ExendedFieldsRequestRoot.cs" />
+    <Compile Include="ExtendedFieldInboundClasses\FieldList.cs" />
+    <Compile Include="FractionToDecimalConversion.cs" />
+    <Compile Include="FractionValueValidation.cs" />
+    <Compile Include="InboundClass.cs" />
+    <Compile Include="MetricToDecimalConversionClass.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="StyleBOMsRequestPayload.cs" />
+    <Compile Include="StyleBOORequestPayload.cs" />
+    <Compile Include="StyleCareRequestPayload.cs" />
+    <Compile Include="StyleCharacteristicsRequestPayload.cs" />
+    <Compile Include="StyleColorwaysRequestPayload.cs" />
+    <Compile Include="StyleCostingRequestPayload.cs" />
+    <Compile Include="StyleInboundClasses\BomValuesInbound.cs" />
+    <Compile Include="StyleInboundClasses\ColorContent.cs" />
+    <Compile Include="StyleInboundClasses\CustomData.cs" />
+    <Compile Include="StyleInboundClasses\FieldValueInbound.cs" />
+    <Compile Include="StyleInboundClasses\StyleBomInbound.cs" />
+    <Compile Include="StyleInboundClasses\StylecareAndContent.cs" />
+    <Compile Include="StyleInboundClasses\StyleCarryOver.cs" />
+    <Compile Include="StyleInboundClasses\StyleCharacteristic.cs" />
+    <Compile Include="StyleInboundClasses\StyleColorway.cs" />
+    <Compile Include="StyleInboundClasses\Stylecosting.cs" />
+    <Compile Include="StyleInboundClasses\StyleInboundInfo.cs" />
+    <Compile Include="StyleInboundClasses\StyleInboundRoot.cs" />
+    <Compile Include="StyleInboundClasses\StyleMeasurement.cs" />
+    <Compile Include="StyleInboundClasses\StyleMeasurementJSON.cs" />
+    <Compile Include="StyleInboundClasses\StyleMeasurementSamples.cs" />
+    <Compile Include="StyleInboundClasses\StyleOverview2Inbound.cs" />
+    <Compile Include="StyleInboundClasses\StyleRequest.cs" />
+    <Compile Include="StyleInboundClasses\StyleSizeRangeInbound.cs" />
+    <Compile Include="StyleInboundClasses\SubEntitiesInbound.cs" />
+    <Compile Include="StyleInboundClasses\SubEntityInbound.cs" />
+    <Compile Include="StyleInfoRequestPayload.cs" />
+    <Compile Include="StyleMeasurementRequestPayload.cs" />
+    <Compile Include="StyleOverview2RequestPayload.cs" />
+    <Compile Include="StyleRequestPayload.cs" />
+    <Compile Include="StyleSampleMeasurementRequestPayload.cs" />
+    <Compile Include="StyleSizeRangeRequestPayload.cs" />
+    <Compile Include="StyleSupplierRequestPayload.cs" />
+    <Compile Include="UpdateStyleBOMsRequestPayload.cs" />
+    <Compile Include="UpdateStyleBOORequestPayload.cs" />
+    <Compile Include="UpdateStyleCareRequestPayload.cs" />
+    <Compile Include="UpdateStyleCharacteristicsRequestPayload.cs" />
+    <Compile Include="UpdateStyleColorwaysRequestPayload.cs" />
+    <Compile Include="UpdateStyleCostingRequestPayload.cs" />
+    <Compile Include="UpdateStyleInfoRequestPayload.cs" />
+    <Compile Include="UpdateStyleMeasurementRequestPayload.cs" />
+    <Compile Include="UpdateStyleOverview2RequestPayload.cs" />
+    <Compile Include="UpdateStyleSizeRangeRequestPayload.cs" />
+    <Compile Include="UpdateStyleSupplierRequestPayload.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

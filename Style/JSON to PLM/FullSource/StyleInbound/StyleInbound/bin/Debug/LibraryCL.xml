@@ -1,0 +1,1820 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>LibraryCL</name>
+    </assembly>
+    <members>
+        <member name="T:LibraryCL.Care.Delete.Request.CareDeleteRequestRoot">
+             <summary>
+            Api used: /api​/library​/basic​/care​/delete
+             </summary>   
+        </member>
+        <member name="T:LibraryCL.Care.Delete.Response.CareDeleteResponseRoot">
+             <summary>
+            Api used:  /api​/library​/basic​/care​/delete
+             </summary> 
+        </member>
+        <member name="P:LibraryCL.Care.Save.Request.CareSaveImage.attaFileListId">
+            <summary>
+             Image ID for unique identtity
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Care.Save.Request.CareSaveImage.cFilename">
+            <summary>
+            unknown
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Care.Save.Request.CareSaveImage.isDefault">
+            <summary>
+            Is delete is status like 0 or 1
+            </summary>
+        </member>
+        <member name="T:LibraryCL.Care.Save.Request.CareSaveRequestRoot">
+             <summary>
+            Api used: /api/library/basic/care/save
+             </summary>
+        </member>
+        <member name="T:LibraryCL.Care.Save.Response.CareSaveResponseRoot">
+             <summary>
+            Api used: /api/library/basic/care/save
+             </summary>
+        </member>
+        <member name="T:LibraryCL.ColorPalette.DeleteColor.Request.ColorPaletteDeleteColorRequestRoot">
+            <summary>
+            deleteColor API is only for screen layout
+            </summary>
+        </member>
+        <member name="T:LibraryCL.ColorPalette.DeleteSubEntity.Request.ColorPaletteDeleteSubEntityRequestRoot">
+            <summary>
+            <Remark>
+            API Link - /api/library/colorpalette/data/deletesubentities
+            </Remark>
+            </summary>
+        </member>
+        <member name="T:LibraryCL.ColorPalette.DeleteSubEntity.Response.ColorPaletteDeleteSubEntityResponseRoot">
+            <summary>
+            <Remark>
+            API Link - /api/library/colorpalette/data/deletesubentities
+            </Remark>
+            </summary>
+        </member>
+        <member name="T:LibraryCL.ColorPalette.Delete.Request.ColorPaletteDeleteRequestRoot">
+            <summary>
+            <Remark>
+            API Link - ​/api​/library​/basic​/characteristic​/delete
+            </Remark>
+            </summary>
+        </member>
+        <member name="T:LibraryCL.ColorPalette.Delete.Response.ColorPaletteDeleteResponseRoot">
+            <summary>
+            <Remark>
+            API Link - ​/api​/library​/basic​/characteristic​/delete
+            </Remark>
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ColorPalette.Save.Request.ColorPaletteSaveRequestRoot.ColorPaletteData">
+            <summary>
+            <Remark>
+            API Link - /api/library/colorpalette/v2/data/save
+            </Remark> 
+            </summary>
+        </member>
+        <member name="T:LibraryCL.ColorPalette.Save.Response.ColoPaletteSaveResponseRoot">
+            <summary>
+            <Remark>
+            API Link - /api/library/colorpalette/v2/data/save
+            </Remark> 
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Atta.ObjectFilePath">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Atta.ObjectExtension">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Atta.Sequence">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Atta.Details">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Atta.ModifyDate">
+            <summary>
+            ModifyDate Of Atta.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Atta.IsDefault">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Atta.ObjectId">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Atta.OriginalObjectName">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Atta.ObjectStream">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.AttaDetails.file">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.AttaDetails.atta">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Color.Id">
+            <summary>
+            Id Of Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Color.Code">
+            <summary>
+            Code Of Color. 
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Color.Name">
+            <summary>
+            Name Of Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Color.Type">
+            <summary>
+            Type Of Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Color.RedValue">
+            <summary>
+            RedValue Of Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Color.GreenValue">
+            <summary>
+            GreenValue OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Color.BValue">
+            <summary>
+            BValue Of Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Color.HexValue">
+            <summary>
+            HexValue Of Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Color.CyanValue">
+            <summary>
+            CyanValue Of Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Color.MagentaValue">
+            <summary>
+            MagentaValue Of Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Color.YellowValue">
+            <summary>
+            YellowValue Of Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Color.KeyValue">
+            <summary>
+            KeyValue Of Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Color.LightValue">
+            <summary>
+            LightValue Of Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Color.AValue">
+            <summary>
+            AValue Of Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Color.BlueValue">
+            <summary>
+            BlueValue Of Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Color.PantoneCode">
+            <summary>
+            PantoneCode Of Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Color.ModifyDate">
+            <summary>
+            
+            </summary>
+            <remarks>
+            Start - Exist in Update request paylod.
+            </remarks>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorAttribute.ColorAttrId">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorAttribute.Code">
+            <summary>
+            Codr Of ColorAttribute.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorAttribute.Value">
+            <summary>
+            Value Of ColorAttribute.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.Id">
+            <summary>
+            Color Id.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.Code">
+            <summary>
+            Color Code.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.Name">
+            <summary>
+            Color Name.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.Description">
+            <summary>
+            color Description.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.Type">
+            <summary>
+            Color Type.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.Shade">
+            <summary>
+            Shade OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.RedValue">
+            <summary>
+            RedValue OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.GreenValue">
+            <summary>
+            GreenValue OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.BlueValue">
+            <summary>
+            BlueValue OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.HexValue">
+            <summary>
+            HexValue OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.CyanValue">
+            <summary>
+            CyanValue OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.MagentaValue">
+            <summary>
+            MagentaValue OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.YellowValue">
+            <summary>
+            YellowValue OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.KeyValue">
+            <summary>
+            KeyValue OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.LightValue">
+            <summary>
+            LightValue OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.AValue">
+            <summary>
+            AValue OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.BValue">
+            <summary>
+            BValue OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.PantoneCode">
+            <summary>
+            PantoneCode OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.NRFCode">
+            <summary>
+            NRFCode OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.AltName">
+            <summary>
+            AltName OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.SeasonId">
+            <summary>
+            SeasonId OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.Status">
+            <summary>
+            Status OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.ERPCode">
+            <summary>
+            ERPCode OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.CMYK">
+            <summary>
+            CMYK OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.FreeFieldOne">
+            <summary>
+            FreeFieldOne OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.FreeFieldTwo">
+            <summary>
+            FreeFieldTwo OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.FreeFieldThree">
+            <summary>
+            FreeFieldThree OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.UserDefinedOne">
+            <summary>
+            UserDefined One OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.UserDefinedTwo">
+            <summary>
+            UserDefinedTwo OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.UserDefinedThree">
+            <summary>
+            UserDefinedThree OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.ColorwayFamilyId">
+            <summary>
+            ColorwayFamilyId OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.SubType">
+            <summary>
+            SubType OF Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.ColorwayValues">
+            <summary>
+            ColorwayValues Of Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.Images">
+            <summary>
+            Image Of Images List.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.ColorsAttributes">
+            <summary>
+            List Of ColorAttributes Of Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.RowVersionText">
+            <summary>
+            
+            </summary>
+            <remarks>
+            Start- EXISTING IN ION API BUT Not IN FASHION PLM
+            </remarks>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.IsArtwork">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.ColorContent">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.Status_Lookup">
+            <remarks>
+            End- EXISTING IN ION API But Not In Fashion PLM.
+            </remarks>
+            <summary>
+             
+             </summary>
+             <remarks>
+              Start-Exist In Fashion PLM But Not In ION API. 
+             </remarks>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.UserDefinedTwo_Lookup">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.Shade_Lookup">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.ColorwayFamilyId_Lookup">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.UserDefinedOne_Lookup">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.UserDefinedThree_Lookup">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.SeasonId_Lookup">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.SubType_Lookup">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "P:LibraryCL.Colors.Save.Request.ColorData.ModifyId_Lookup" -->
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.ModifyDate">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.ImageCustom">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.Image">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.ImageThumb">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.LAB">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.ModifyId">
+            <summary>
+            ModifyId Of Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.ModifyDateOriginal">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.ColorwayId">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.RowVersion">
+            <summary>
+            RowVerion Of Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.ColorVal">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorData.OperationalStatus">
+            <summary>
+             
+             </summary>
+             <remarks>
+             End - Exist in Update request paylod.
+             </remarks>
+        </member>
+        <member name="T:LibraryCL.Colors.Save.Request.ColorSaveRequestRoot">
+            <summary>
+            
+            </summary>
+            <remarks>
+            API Link:-​/api​/library​/colors​/data​/save
+            </remarks>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorSaveRequestRoot.ColorsData">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorSaveRequestRoot.RequestType">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorSaveRequestRoot.IdGenContextVal">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorwayValue.Id">
+            <summary>
+            Id Of ColorwayValue
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorwayValue.Code">
+            <summary>
+            Code Of ColorwayValue.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorwayValue.ComboColorwayId">
+            <summary>
+            ComboColorwayId Of Color.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorwayValue.Name">
+            <summary>
+            Name Of  ColorwayValue.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorwayValue.Sequence">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorwayValue.Color">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorwayValue.ColorwayId">
+            <summary>
+            UNKNOWN
+            </summary>
+            <remarks>
+            Start - Exist In Update Request Payload
+            </remarks>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorwayValue.ModifyDate">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorwayValue.ModifyId">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorwayValue.IsDeleted">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.ColorwayValue.ModifyDateOriginal">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Detail.Name">
+            <summary>
+            Name Of Details.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Detail.Note">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Detail.DlType">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Detail.Type">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Ffile.preview">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Image.AttaFileListId">
+            <summary>
+            Image AttaFiledListId.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Image.CFilename">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Image.IsDefault">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Image.OFilename">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Image.Blob">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Image.ReferenceId">
+            <summary>
+            Image Of ReferenaceId.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Image.Code">
+            <summary>
+            
+            </summary>
+            <remarks>
+            Start - Exist In Update Request Payload.
+            </remarks>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Image.Attadetails">
+            <summary>
+            
+            </summary>
+            <remarks>
+            This Field Exist When Upload The Image Otherwise Not Exist.
+            </remarks>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Image.ModifyDate">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Image.ImageCustom">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Image.IsDeleted">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Image.IsModified">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Image.ModifyId">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Image.image">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Image.ImageThumb">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Image.Seq">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Image.ModifyDateOriginal">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Lookup.Id">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Lookup.Code">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Request.Lookup.Name">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Response.ColorAttrIds.TemId">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Response.ColorAttrIds.ColorAttrId">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="T:LibraryCL.Colors.Save.Response.ColorSaveResponseRoot">
+            <summary>
+            
+            </summary>
+            <remarks>
+            API Link:-​/api​/library​/colors​/data​/save
+            </remarks>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Response.ColorSaveResponseRoot.Id">
+            <summary>
+            Color Id.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Response.ColorSaveResponseRoot.Code">
+            <summary>
+            Color Code.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Response.ColorSaveResponseRoot.ModifyId">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Response.ColorSaveResponseRoot.ModifyDate">
+            <summary>
+            ModifyDate Of Color Response.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Response.ColorSaveResponseRoot.ColorValIds">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Response.ColorSaveResponseRoot.ColorAttrIds">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Response.ColorSaveResponseRoot.ColorUsed">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Response.ColorSaveResponseRoot.RowVersionText">
+            <summary>
+            RowVersionText Of Coloe Response.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Response.ColorValIds.TempId">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Response.ColorValIds.ColorValueId">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Colors.Save.Response.ColorValIds.ComboColorId">
+            <summary>
+            ColorVaLIds Of Color ComboColorID. 
+            </summary>
+        </member>
+        <member name="T:LibraryCL.CostElement.Delete.Request.CostElementDeleteRequestRoot">
+            <summary>
+            Api used: /api/library/basic/costelement/delete
+            </summary>
+        </member>
+        <member name="T:LibraryCL.CostElement.Delete.Response.CostElementDeleteResponseRoot">
+            <summary>
+            Api used: /api/library/basic/costelement/delete
+            </summary>
+        </member>
+        <member name="T:LibraryCL.CostElement.Request.CostElementSaveRequestRoot">
+            <summary>
+            Api used: /api/library/basic/costelement/save
+            </summary>
+        </member>
+        <member name="T:LibraryCL.CostElement.Response.CostElementSaveResponseRoot">
+            <summary>
+            Api used: /api/library/basic/costelement/save
+            </summary>
+        </member>
+        <member name="T:LibraryCL.CostModel.Delete.Request.CostModelDeleteRequestRoot">
+            <summary>
+            Api used: /api/library/basic/costmodel/delete
+            </summary>
+        </member>
+        <member name="P:LibraryCL.CostModel.Delete.Request.CostModelDeleteRequestRoot.costModelIds">
+            <summary>
+            Unique cost Modal id or key to Delete the record
+            </summary>
+        </member>
+        <member name="T:LibraryCL.CostModel.Delete.Response.CostModelDeleteResponseRoot">
+            <summary>
+            Api used: /api/library/basic/costmodel/delete
+            </summary>
+        </member>
+        <member name="P:LibraryCL.CostModel.Delete.Response.CostModelDeleteResponseRoot.costModelIds">
+            <summary>
+            Unique Cost model ID or Key which get delete after delete API call.
+            </summary>
+        </member>
+        <member name="T:LibraryCL.CostModel.Save.Request.CostModelSaveRequestRoot">
+            <summary>
+            Api used: /api​/library​/basic​/costmodel​/save
+            </summary>
+        </member>
+        <member name="P:LibraryCL.CostModel.Save.Request.CostModelSaveRequestRoot.key">
+            <summary>
+            Unique ID for unique Identifiaction
+            </summary>
+        </member>
+        <member name="P:LibraryCL.CostModel.Save.Request.CostModelSaveRequestRoot.fieldValues">
+            <summary>
+            consist of  field Name and Values eg-Name and Description
+            </summary>
+        </member>
+        <member name="P:LibraryCL.CostModel.Save.Request.CostModelSaveRequestRoot.subEntities">
+            <summary>
+            Sub entity consist cost elements of cost model Like (seq,cost level, Code,Name, Create)
+            </summary>
+        </member>
+        <member name="P:LibraryCL.CostModel.Save.Request.CostModelSaveRequestRoot.RowVersionText">
+            <summary>
+            Unique backennd key which get from by debuging On GET API CALL in response,it's used to update the record . 
+            </summary>
+        </member>
+        <member name="P:LibraryCL.CostModel.Save.Request.CostModelSaveRequestRoot.isCopy">
+            <summary>
+            unknown
+            </summary>
+        </member>
+        <member name="P:LibraryCL.CostModel.Save.Request.CostModelSaveRequestRoot.offset">
+            <summary>
+            unknown
+            </summary>
+        </member>
+        <member name="T:LibraryCL.CostModel.Save.Response.CostModelSaveResponseRoot">
+            <summary>
+            Api used: /api​/library​/basic​/costmodel​/save
+            </summary>
+        </member>
+        <member name="P:LibraryCL.CostModel.Save.Response.CostModelSaveResponseRoot.newKeys">
+            <summary>
+            List of details of sub entity in response
+            </summary>
+        </member>
+        <member name="P:LibraryCL.CostModel.Save.Response.CostModelSaveResponseRoot.modifyDate">
+            <summary>
+            Modified date i.e created date 
+            </summary>
+        </member>
+        <member name="P:LibraryCL.CostModel.Save.Response.CostModelSaveResponseRoot.key">
+            <summary>
+            unique ID to identified Cost Model record idntically
+            </summary>
+        </member>
+        <member name="P:LibraryCL.CostModel.Save.Response.CostModelSaveResponseRoot.rowVersionText">
+            <summary>
+            unique alpha numeric code require to update and modified the record
+            </summary>
+        </member>
+        <member name="P:LibraryCL.CostModel.Save.Response.CostModelSaveResponseRoot.addedCode">
+            <summary>
+            unknown
+            </summary>
+        </member>
+        <member name="T:LibraryCL.Currency.Delete.Request.CurrencyDeleteRequestRoot">
+            <summary>
+            <Remark>
+            API Link - /api​/library​/currency​/data​/delete
+            </Remark>
+            </summary>
+        </member>
+        <member name="T:LibraryCL.Currency.Delete.Response.CurrencyDeleteResponseRoot">
+            <summary>
+            <Remark>
+            API Link - /api​/library​/currency​/data​/delete
+            </Remark>
+            </summary>
+        </member>
+        <member name="T:LibraryCL.Currency.Save.Request.CurrencySaveRequestRoot">
+            <summary>
+            <Remark>
+            API Link - /api/library/currency/data/save
+            </Remark>
+            </summary>
+        </member>
+        <member name="T:LibraryCL.Currency.Save.Response.CurrencySaveResponseRoot">
+            <summary>
+            <Remark>
+            API Link - /api/library/currency/data/save
+            </Remark>
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Dictionary.Save.Response.newKeys.newKey">
+            <summary>
+            originalKey
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Dictionary.Save.Response.newKeys.entity">
+            <summary>
+            newKey
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Dictionary.Save.Response.newKeys.dateCreated">
+            <summary>
+            entity
+            </summary>
+        </member>
+        <member name="T:LibraryCL.ExchangeRate.Delete.Request.ExDeleteRequestRoot">
+             <summary>
+            Api used:  /api/library/exchangerate/data/delete
+             </summary>
+            <summary>
+            Request payload for exchange rate delete
+            </summary>
+        </member>
+        <member name="T:LibraryCL.ExchangeRate.Delete.Response.ExDeleteResponseRoot">
+             <summary>
+            Api used:  /api/library/exchangerate/data/delete
+             </summary>
+        </member>
+        <member name="T:LibraryCL.ExchangeRate.GetAll.Request.ExGetRequestRoot">
+             <summary>
+            Api used:  /api/library/exchangerate/data/get
+             </summary>
+            <summary>
+            Request payload for exchange rate
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.GetAll.Request.ExGetRequestRoot.pageInfo">
+            <summary>
+            Contains objects to hold generic master and ExchangeRate details
+            </summary>
+        </member>
+        <member name="T:LibraryCL.ExchangeRate.GetAll.Response.ExGetResponse">
+            <summary>
+            Response for get Exchange rate 
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.GetAll.Response.ExGetResponse.exchangeRateId">
+            <summary>
+            unique id
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.GetAll.Response.ExGetResponse.currencyId">
+            <summary>
+            unique currency id eg-1 or 4 or 5
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.GetAll.Response.ExGetResponse.code">
+            <summary>
+            currency code eg-EUR, GBP
+            could be null
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.GetAll.Response.ExGetResponse.name">
+            <summary>
+            same as currency code eg-EUR, GBP
+            could be null
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.GetAll.Response.ExGetResponse.rate">
+            <summary>
+            Exchange rate eg-0.5
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.GetAll.Response.ExGetResponse.status">
+            <summary>
+            status of exchange rate eg- Active or Inactive
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.GetAll.Response.ExGetResponse.comments">
+            <summary>
+            Remark or comment 
+            could be null
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.GetAll.Response.ExGetResponse.type">
+            <summary>
+            type of exchange rate eg-Actual or budget or simulated
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.GetAll.Response.ExGetResponse.validFrom">
+            <summary>
+            valid from date for  exchange rate 
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.GetAll.Response.ExGetResponse.validTo">
+            <summary>
+            exchange rate valid till date
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.GetAll.Response.ExGetResponse.default">
+            <summary>
+            unknown
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.GetAll.Response.ExGetResponse.modifyName">
+            <summary>
+            exchage rate modified by userName 
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.GetAll.Response.ExGetResponse.modifyId">
+             <summary>
+            Modified id  eg - 0
+             </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.GetAll.Response.ExGetResponse.modifyDate">
+            <summary>
+            date on which exchange record modified 
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.GetAll.Response.ExGetResponse.rowVersion">
+            <summary>
+            unknown eg-0000000000001572 ,0000000000001573
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.GetAll.Response.ExGetResponse.curr">
+            <summary>
+            currency eg-EUR,GBP
+            </summary>
+        </member>
+        <member name="T:LibraryCL.ExchangeRate.GetAll.Response.ExGetResponseRoot">
+             <summary>
+            Api used:  /api/library/exchangerate/data/get
+             </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.GetAll.Response.ExGetResponseRoot.totalCount">
+            <summary>
+            count of exchange rate record eg- 4 if records are there.
+            </summary>
+        </member>
+        <member name="T:LibraryCL.ExchangeRate.Save.Request.ExchangeRate">
+            <summary>
+            Request payload for exchange rate on save 
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.Save.Request.ExchangeRate.exchangeRateId">
+            <summary>
+            unique id
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.Save.Request.ExchangeRate.currencyId">
+            <summary>
+            unique currency id eg-1 or 4 or 5
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.Save.Request.ExchangeRate.rate">
+            <summary>
+            Exchange rate eg-0.5
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.Save.Request.ExchangeRate.status">
+            <summary>
+            status of exchange rate eg- 1,
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.Save.Request.ExchangeRate.comments">
+            <summary>
+            type of exchange rate eg-Actual or budget or simulated
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.Save.Request.ExchangeRate.type">
+            <summary>
+            type of exchange rate eg-2(as per selected type)
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.Save.Request.ExchangeRate.validFrom">
+            <summary>
+            valid from date for  exchange rate 
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.Save.Request.ExchangeRate.validTo">
+            <summary>
+            exchange rate valid till date
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.Save.Request.ExchangeRate.modifyId">
+             <summary>
+            Modified id  eg - 17
+             </summary>
+        </member>
+        <member name="T:LibraryCL.ExchangeRate.Save.Request.ExSaveRequestRoot">
+             <summary>
+            Api used:  /api/library/exchangerate/data/save
+             </summary>
+            <summary>
+            Request payload for Exchange rate on save
+            </summary>
+        </member>
+        <member name="T:LibraryCL.ExchangeRate.Save.Response.ExSaveResponseRoot">
+            <summary>
+            Api used: /api/library/exchangerate/data/save
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.Save.Response.ExSaveResponseRoot.exchangeRateId">
+            <summary>
+            unique id
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.Save.Response.ExSaveResponseRoot.modifyName">
+             <summary>
+             exchage rate modified by userName 
+            could be null 
+             </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.Save.Response.ExSaveResponseRoot.modifyDate">
+            <summary>
+            date on which exchange record modified 
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExchangeRate.Save.Response.ExSaveResponseRoot.rowVersion">
+            <summary>
+            used as unique id to update the record or changes eg-00000000000042ce
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.GetAllList.Response.DropdownValuesItem.id">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.GetAllList.Response.DropdownValuesItem.code">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.GetAllList.Response.DropdownValuesItem.name">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.GetAllList.Response.DropdownValuesItem.description">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.GetAllList.Response.DropdownValuesItem.status">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.GetAllList.Response.DropdownValuesItem.seq">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.GetAllList.Response.DropdownValuesItem.deleted">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.GetAllList.Response.ExtFieldsGetAllResponseRoot.list">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.GetAllList.Response.ExtFieldsGetAllResponseRoot.totalCount">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.GetAllList.Response.ListItem.extFldId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.GetAllList.Response.ListItem.moduleExtFldId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.GetAllList.Response.ListItem.name">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.GetAllList.Response.ListItem.entity">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.GetAllList.Response.ListItem.type">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.GetAllList.Response.ListItem.label">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.GetAllList.Response.ListItem.dropdownValues">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.GetAllList.Response.ListItem.createdBy">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.GetAllList.Response.ListItem.modifyBy">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.GetAllList.Response.ListItem.createDate">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.GetAllList.Response.ListItem.modifyDate">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ExtendedFields.Update.Response.ExtendedFieldUpdateResponseRoot.key">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:LibraryCL.GenericLookup.GetAll.Request.GLGetAllRequestRoot">
+            <summary>
+            Create an object of this class to create request payload of GenericLookup.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GenericLookup.GetAll.Request.GLGetAllRequestRoot.glRefIds">
+            <summary>
+            To fetch specific lookup masters.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GenericLookup.GetAll.Response.GLGetAllResponseRoot.genericLookupDto">
+            <summary>
+            Contains objects to hold generic master and lookup details.
+            </summary>
+        </member>
+        <member name="T:LibraryCL.GenericLookup.GetAll.Response.GlRef">
+            <summary>
+            This class is used to hold information of the Lookup masters.
+            Like Brand, Activity Type, etc.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GenericLookup.GetAll.Response.GlRef.glRefId">
+            <summary>
+            Unique ID
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GenericLookup.GetAll.Response.GlRef.type">
+            <summary>
+            Type of the Generic lookup. E.g. Brand
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GenericLookup.GetAll.Response.GlRef.tableRef">
+            <summary>
+            SQL Table Name used to store Lookup Items
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GenericLookup.GetAll.Response.GlRef.tableRefPk">
+            <summary>
+            Primary key column in SQL Table.
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GenericLookup.GetAll.Response.GlRef.status">
+            <summary>
+            Active = 1 / Inactive = 0
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GenericLookup.GetAll.Response.GlRef.seq">
+            <summary>
+            Sequence number of Generic Lookup Master
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GenericLookup.GetAll.Response.GlRef.lastModifyDate">
+            <summary>
+            Last modified on
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GenericLookup.GetAll.Response.GlRef.modifyId">
+            <summary>
+            Last modified by
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GenericLookup.GetAll.Response.GlRef.isDeleted">
+            <summary>
+            Whether generic lookup is deleted or not.
+            </summary>
+        </member>
+        <member name="T:LibraryCL.GradeRule.Delete.Request.GradeRuleDeleteRequestRoot">
+            <summary>
+            <Remark>
+            API Link - ​/api/library/graderule/delete
+            </Remark>
+            </summary>
+        </member>
+        <member name="T:LibraryCL.GradeRule.Delete.Response.GradeRuleDeleteResponseRoot">
+            <summary>
+            <Remark>
+            API Link - ​/api/library/graderule/delete
+            </Remark>
+            </summary>
+        </member>
+        <member name="T:LibraryCL.GradeRule.Save.Request.GradeRuleSaveRequestRoot">
+            <summary>
+            <Remark>
+            API Link - ​/api​/library​/graderule​/save
+            </Remark>
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GradeRule.Save.Request.GradeRuleSaveRequestRoot.Key">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GradeRule.Save.Request.GradeRuleSaveRequestRoot.FieldValues">
+            <summary>
+            List of field values
+            </summary>    
+        </member>
+        <member name="P:LibraryCL.GradeRule.Save.Request.GradeRuleSaveRequestRoot.SubEntities">
+            <summary>
+            List of subEntities
+            </summary> 
+        </member>
+        <member name="P:LibraryCL.GradeRule.Save.Request.GradeRuleSaveRequestRoot.DeletedGradeRuleSizeIds">
+            <summary>
+            ID to delete GradeRule size
+            </summary>
+            <remarks>
+            Exist in Save request paylod but not in Update request paylod
+            </remarks>
+        </member>
+        <member name="P:LibraryCL.GradeRule.Save.Request.GradeRuleSaveRequestRoot.DeletedGradeRulePomIds">
+            <summary>
+            ID to delete GradeRule Pom
+            </summary>
+            <remarks>
+            Exist in Save request paylod but not in Update request paylod
+            </remarks>
+        </member>
+        <member name="P:LibraryCL.GradeRule.Save.Response.GradeRuleDto.id">
+            <summary>
+            UNIQUE ID
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GradeRule.Save.Response.GradeRuleDto.modifyId">
+            <summary>
+            ID of Modify by
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GradeRule.Save.Response.GradeRuleDto.modifyDate">
+            <summary>
+            Modify date
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GradeRule.Save.Response.GradeRuleDto.gradeRulePomDto">
+            <summary>
+            List of GradeRule Dto
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GradeRule.Save.Response.GradeRuleDto.gradeRuleSizeDto">
+            <summary>
+            List of GradeRuleSizeDto  
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GradeRule.Save.Response.GradeRuleDto.gradeRulePomSizeDto">
+            <summary>
+            List of GradeRulePomSizeDto
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GradeRule.Save.Response.GradeRulePomDto.id">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GradeRule.Save.Response.GradeRulePomDto.tempId">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GradeRule.Save.Response.GradeRulePomDto.sequence">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GradeRule.Save.Response.GradeRulePomSizeDto.id">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GradeRule.Save.Response.GradeRulePomSizeDto.tempId">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GradeRule.Save.Response.GradeRulePomSizeDto.gradeRulePomId">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GradeRule.Save.Response.GradeRulePomSizeDto.gradeRuleSizeId">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="T:LibraryCL.GradeRule.Save.Response.GradeRuleSaveResponseRoot">
+            <summary>
+            <Remark>
+            API Link - ​/api​/library​/graderule​/save
+            </Remark>
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GradeRule.Save.Response.GradeRuleSizeDto.id">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="P:LibraryCL.GradeRule.Save.Response.GradeRuleSizeDto.tempId">
+            <summary>
+            UNKNOWN
+            </summary>
+        </member>
+        <member name="T:LibraryCL.ItemType.Delete.Request.ItemTypeDeleteRequestRoot">
+            <summary>
+            <Remark>
+            API Link - /api​/library​/itemtype​/data​/delete
+            </Remark>
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "P:LibraryCL.ItemType.Save.Request.ItemTypeSaveRequest.Id" -->
+        <member name="P:LibraryCL.ItemType.Save.Request.ItemTypeSaveRequest.Code">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Save.Request.ItemTypeSaveRequest.Description">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Save.Request.ItemTypeSaveRequest.Name">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Save.Request.ItemTypeSaveRequest.TempCode">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Save.Response.ItemTypeSaveResponseRoot.id">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Save.Response.ItemTypeSaveResponseRoot.modifyId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Save.Response.ItemTypeSaveResponseRoot.modifyDate">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Save.Response.ItemTypeSaveResponseRoot.rowVersionText">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Save.Response.ItemTypeSaveResponseRoot.brokenRules">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Update.Request.ItemTypeUpdate.ModifyDate">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Update.Request.ItemTypeUpdate.RowVersionText">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Update.Request.ItemTypeUpdate.Name">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Update.Request.ItemTypeUpdate.Code">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Update.Request.ItemTypeUpdate.Status">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Update.Request.ItemTypeUpdate.ModifyId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Update.Request.ItemTypeUpdate.Id">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Update.Request.ItemTypeUpdate.Description">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Update.Request.ItemTypeUpdate.RowVersion">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Update.Response.ItemTypeUpdateResponseRoot.id">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Update.Response.ItemTypeUpdateResponseRoot.modifyId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Update.Response.ItemTypeUpdateResponseRoot.modifyDate">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.ItemType.Update.Response.ItemTypeUpdateResponseRoot.rowVersionText">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.SUPPLIERNAME">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.INTERNALEXTERNAL">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.STATUS">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.COUNTRYID">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.COUNTRY">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.PHONE">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.ADDRESSNO">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.ADDRESS1">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.ADDRESS2">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.REFERENCETYPE">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.MAINCONTACT">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.MAINCONTACTEMAIL">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.DELIVERYMETHODID">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.DELIVERYMETHOD">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.DELIVERYTERMSID">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.DELIVERYTERMS">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.PAYMENTTERMSID">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.PAYMENTTERMS">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.SUPPLIERTYPEID">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.SUPPLIERTYPE">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.CURRENCYID">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.CURRENCY">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.CITY">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.FROMDATE">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.ISPROCESS">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.GetAll.Response.Partner.ITEM_ACTION_FLAG">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.Update.Request.PartnerUpdateRequestRoot.key">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.Update.Request.PartnerUpdateRequestRoot.subentities">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.Update.Request.PartnerUpdateRequestRoot.RowVersionText">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.Update.Request.PartnerUpdateRequestRoot.modifyId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.Update.Request.PartnerUpdateRequestRoot.userId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.Update.Request.PartnerUpdateRequestRoot.updateToSystemPartnerUser">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.Update.Request.PartnerUpdateRequestRoot.Schema">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.Update.Response.PartnerUpdateResponseRoot.newKeys">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.Update.Response.PartnerUpdateResponseRoot.modifyDate">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.Update.Response.PartnerUpdateResponseRoot.parent">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.Update.Response.PartnerUpdateResponseRoot.key">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.Update.Response.PartnerUpdateResponseRoot.rowVersionText">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.Update.Response.PartnerUpdateResponseRoot.addedCode">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.Update.Response.PartnerUpdateResponseRoot.brokenRules">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Partner.Update.Response.PartnerUpdateResponseRoot.exception">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryCL.Size.Delete.Response.SizeDeleteResponseRoot.sizeIds">
+            <summary>
+            Unique Id.
+            </summary>
+        </member>
+    </members>
+</doc>

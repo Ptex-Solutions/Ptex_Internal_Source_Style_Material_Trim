@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|d:\\bigdog\\vinay\\int\\styleimport\\int.sty.cr.cld.4276_v4.52\\asp\\json to plm\\fullsource\\styleinbound\\styleinbound\\inboundclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|solutionrelative:styleinbound\\inboundclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\styleinbound\\updatestylecolorwaysrequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|solutionrelative:styleinbound\\updatestylecolorwaysrequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\styleinbound\\updatestyleinforequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|solutionrelative:styleinbound\\updatestyleinforequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\styleinbound\\styleinforequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|solutionrelative:styleinbound\\styleinforequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\styleinbound\\stylesupplierrequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|solutionrelative:styleinbound\\stylesupplierrequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\styleinbound\\createmeasurementjsonfromexcel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|solutionrelative:styleinbound\\createmeasurementjsonfromexcel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\styleinbound\\stylecostingrequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|solutionrelative:styleinbound\\stylecostingrequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vmohite\\AppData\\Local\\Temp\\.vsdbgsrc\\a1606381fd4aadf2a43288ce375eb7f30dacfa444a96876c50b5d57cb1552b46\\StyleSupplierDetailListMapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\styleinbound\\updatestylebomsrequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|solutionrelative:styleinbound\\updatestylebomsrequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\styleinbound\\styleinboundclasses\\styleinboundroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|solutionrelative:styleinbound\\styleinboundclasses\\styleinboundroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\styleinbound\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|solutionrelative:styleinbound\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\styleinbound\\stylecolorwaysrequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|solutionrelative:styleinbound\\stylecolorwaysrequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\styleinbound\\styleinboundclasses\\stylerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|solutionrelative:styleinbound\\styleinboundclasses\\stylerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\styleinbound\\stylesamplemeasurementrequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|solutionrelative:styleinbound\\stylesamplemeasurementrequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\styleinbound\\stylesizerangerequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{320FB2B3-C57F-4FAA-AD1F-DA7D7566FD54}|StyleInbound\\StyleInbound.csproj|solutionrelative:styleinbound\\stylesizerangerequestpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UpdateStyleColorwaysRequestPayload.cs",
+              "DocumentMoniker": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\UpdateStyleColorwaysRequestPayload.cs",
+              "RelativeDocumentMoniker": "StyleInbound\\UpdateStyleColorwaysRequestPayload.cs",
+              "ToolTip": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\UpdateStyleColorwaysRequestPayload.cs",
+              "RelativeToolTip": "StyleInbound\\UpdateStyleColorwaysRequestPayload.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAAALMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T11:11:56.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateMeasurementJSONFromExcel.cs",
+              "DocumentMoniker": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\CreateMeasurementJSONFromExcel.cs",
+              "RelativeDocumentMoniker": "StyleInbound\\CreateMeasurementJSONFromExcel.cs",
+              "ToolTip": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\CreateMeasurementJSONFromExcel.cs",
+              "RelativeToolTip": "StyleInbound\\CreateMeasurementJSONFromExcel.cs",
+              "ViewState": "AgIAAKgDAAAAAAAAAAAAAKgDAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T10:28:56.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StyleColorwaysRequestPayload.cs",
+              "DocumentMoniker": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\StyleColorwaysRequestPayload.cs",
+              "RelativeDocumentMoniker": "StyleInbound\\StyleColorwaysRequestPayload.cs",
+              "ToolTip": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\StyleColorwaysRequestPayload.cs",
+              "RelativeToolTip": "StyleInbound\\StyleColorwaysRequestPayload.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAAAH4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T11:36:46.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StyleSampleMeasurementRequestPayload.cs",
+              "DocumentMoniker": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\StyleSampleMeasurementRequestPayload.cs",
+              "RelativeDocumentMoniker": "StyleInbound\\StyleSampleMeasurementRequestPayload.cs",
+              "ToolTip": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\StyleSampleMeasurementRequestPayload.cs",
+              "RelativeToolTip": "StyleInbound\\StyleSampleMeasurementRequestPayload.cs",
+              "ViewState": "AgIAAA4GAAAAAAAAAIAwwB0GAADEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T09:49:24.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InboundClass.cs",
+              "DocumentMoniker": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\InboundClass.cs",
+              "RelativeDocumentMoniker": "StyleInbound\\InboundClass.cs",
+              "ToolTip": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\InboundClass.cs",
+              "RelativeToolTip": "StyleInbound\\InboundClass.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAAAKsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T09:11:15.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StyleSupplierRequestPayload.cs",
+              "DocumentMoniker": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\StyleSupplierRequestPayload.cs",
+              "RelativeDocumentMoniker": "StyleInbound\\StyleSupplierRequestPayload.cs",
+              "ToolTip": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\StyleSupplierRequestPayload.cs",
+              "RelativeToolTip": "StyleInbound\\StyleSupplierRequestPayload.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAAAFMAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T08:53:05.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UpdateStyleInfoRequestPayload.cs",
+              "DocumentMoniker": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\UpdateStyleInfoRequestPayload.cs",
+              "RelativeDocumentMoniker": "StyleInbound\\UpdateStyleInfoRequestPayload.cs",
+              "ToolTip": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\UpdateStyleInfoRequestPayload.cs",
+              "RelativeToolTip": "StyleInbound\\UpdateStyleInfoRequestPayload.cs",
+              "ViewState": "AgIAAJcPAAAAAAAAAAAAAKkPAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T10:10:59.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StyleInfoRequestPayload.cs",
+              "DocumentMoniker": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\StyleInfoRequestPayload.cs",
+              "RelativeDocumentMoniker": "StyleInbound\\StyleInfoRequestPayload.cs",
+              "ToolTip": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\StyleInfoRequestPayload.cs",
+              "RelativeToolTip": "StyleInbound\\StyleInfoRequestPayload.cs",
+              "ViewState": "AgIAACQHAAAAAAAAAAAAADcHAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T10:45:54.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StyleCostingRequestPayload.cs",
+              "DocumentMoniker": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\StyleCostingRequestPayload.cs",
+              "RelativeDocumentMoniker": "StyleInbound\\StyleCostingRequestPayload.cs",
+              "ToolTip": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\StyleCostingRequestPayload.cs",
+              "RelativeToolTip": "StyleInbound\\StyleCostingRequestPayload.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAAAOUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T09:13:12.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\App.config",
+              "RelativeDocumentMoniker": "StyleInbound\\App.config",
+              "ToolTip": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\App.config",
+              "RelativeToolTip": "StyleInbound\\App.config",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-08-06T12:00:57.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StyleSupplierDetailListMapper.cs",
+              "DocumentMoniker": "C:\\Users\\vmohite\\AppData\\Local\\Temp\\.vsdbgsrc\\a1606381fd4aadf2a43288ce375eb7f30dacfa444a96876c50b5d57cb1552b46\\StyleSupplierDetailListMapper.cs",
+              "ToolTip": "C:\\Users\\vmohite\\AppData\\Local\\Temp\\.vsdbgsrc\\a1606381fd4aadf2a43288ce375eb7f30dacfa444a96876c50b5d57cb1552b46\\StyleSupplierDetailListMapper.cs [Read Only]",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAAANAAAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T10:20:35.375Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UpdateStyleBOMsRequestPayload.cs",
+              "DocumentMoniker": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\UpdateStyleBOMsRequestPayload.cs",
+              "RelativeDocumentMoniker": "StyleInbound\\UpdateStyleBOMsRequestPayload.cs",
+              "ToolTip": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\UpdateStyleBOMsRequestPayload.cs",
+              "RelativeToolTip": "StyleInbound\\UpdateStyleBOMsRequestPayload.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T06:56:14.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "StyleSizeRangeRequestPayload.cs",
+              "DocumentMoniker": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\StyleSizeRangeRequestPayload.cs",
+              "RelativeDocumentMoniker": "StyleInbound\\StyleSizeRangeRequestPayload.cs",
+              "ToolTip": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\StyleSizeRangeRequestPayload.cs",
+              "RelativeToolTip": "StyleInbound\\StyleSizeRangeRequestPayload.cs",
+              "ViewState": "AgIAAGcBAAAAAAAAAAAgwIIBAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T12:48:38.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StyleInboundRoot.cs",
+              "DocumentMoniker": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\StyleInboundClasses\\StyleInboundRoot.cs",
+              "RelativeDocumentMoniker": "StyleInbound\\StyleInboundClasses\\StyleInboundRoot.cs",
+              "ToolTip": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\StyleInboundClasses\\StyleInboundRoot.cs",
+              "RelativeToolTip": "StyleInbound\\StyleInboundClasses\\StyleInboundRoot.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAlwBMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T09:45:59.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StyleRequest.cs",
+              "DocumentMoniker": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\StyleInboundClasses\\StyleRequest.cs",
+              "RelativeDocumentMoniker": "StyleInbound\\StyleInboundClasses\\StyleRequest.cs",
+              "ToolTip": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.52\\ASP\\JSON to PLM\\FullSource\\StyleInbound\\StyleInbound\\StyleInboundClasses\\StyleRequest.cs",
+              "RelativeToolTip": "StyleInbound\\StyleInboundClasses\\StyleRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T09:36:19.389Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

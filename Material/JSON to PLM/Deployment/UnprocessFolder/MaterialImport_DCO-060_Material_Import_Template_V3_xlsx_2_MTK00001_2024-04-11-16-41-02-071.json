@@ -1,0 +1,544 @@
+{
+  "materialInfo": {
+    "fieldValues": [
+      {
+        "FieldName": "MaterialCode",
+        "Value": "MTK00001"
+      },
+      {
+        "FieldName": "Season",
+        "Value": "SS25"
+      },
+      {
+        "FieldName": "MaterialName",
+        "Value": "Shell"
+      },
+      {
+        "FieldName": "Brand",
+        "Value": ""
+      },
+      {
+        "FieldName": "Description",
+        "Value": "AFT+"
+      },
+      {
+        "FieldName": "Division",
+        "Value": "Apparel"
+      },
+      {
+        "FieldName": "Status",
+        "Value": "In Concept"
+      },
+      {
+        "FieldName": "Deliveries",
+        "Value": ""
+      },
+      {
+        "FieldName": "MainCategory",
+        "Value": "Material"
+      },
+      {
+        "FieldName": "Category",
+        "Value": "Textile"
+      },
+      {
+        "FieldName": "CategoryGroup",
+        "Value": "Knit"
+      },
+      {
+        "FieldName": "MaterialType",
+        "Value": ""
+      },
+      {
+        "FieldName": "QuantityUOM",
+        "Value": "Meter"
+      },
+      {
+        "FieldName": "UserDefinedField1",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField2",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField4",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField5",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField6",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField7",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField8",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField9",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField10",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField11",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField12",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField13",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField14",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField15",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField16",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField17",
+        "Value": ""
+      },
+      {
+        "FieldName": "FreeField1",
+        "Value": "748 AFT"
+      },
+      {
+        "FieldName": "FreeField2",
+        "Value": ""
+      },
+      {
+        "FieldName": "FreeField3",
+        "Value": ""
+      },
+      {
+        "FieldName": "FreeField4",
+        "Value": ""
+      },
+      {
+        "FieldName": "Mill",
+        "Value": ""
+      },
+      {
+        "FieldName": "Placement",
+        "Value": ""
+      },
+      {
+        "FieldName": "ItemType",
+        "Value": ""
+      },
+      {
+        "FieldName": "Waste%",
+        "Value": ""
+      },
+      {
+        "FieldName": "Finish",
+        "Value": ""
+      },
+      {
+        "FieldName": "Certificate",
+        "Value": ""
+      },
+      {
+        "FieldName": "CriticalMaterial",
+        "Value": ""
+      },
+      {
+        "FieldName": "ChemicalWarning",
+        "Value": ""
+      },
+      {
+        "FieldName": "DiscreteItem",
+        "Value": ""
+      },
+      {
+        "FieldName": "HTSCode",
+        "Value": ""
+      },
+      {
+        "FieldName": "DateField1",
+        "Value": ""
+      },
+      {
+        "FieldName": "DateField2",
+        "Value": ""
+      },
+      {
+        "FieldName": "Notes",
+        "Value": ""
+      },
+      {
+        "FieldName": "TemplateItem",
+        "Value": ""
+      },
+      {
+        "FieldName": "NumericValue1",
+        "Value": "31.5"
+      },
+      {
+        "FieldName": "Designer",
+        "Value": ""
+      },
+      {
+        "FieldName": "Colorist",
+        "Value": ""
+      },
+      {
+        "FieldName": "RawMaterialManager",
+        "Value": ""
+      },
+      {
+        "FieldName": "Responsible",
+        "Value": ""
+      },
+      {
+        "FieldName": "CreatedBy",
+        "Value": ""
+      },
+      {
+        "FieldName": "ModifiedBy",
+        "Value": ""
+      },
+      {
+        "FieldName": "CreateDate",
+        "Value": "04/11/2024"
+      },
+      {
+        "FieldName": "LastModified",
+        "Value": "04/11/2024"
+      },
+      {
+        "FieldName": "IsSetAsMainSupplier",
+        "Value": true
+      },
+      {
+        "FieldName": "MainSupplier",
+        "Value": "CHAOYI"
+      }
+    ],
+    "subEntities": [
+      {
+        "subEntity": "composition",
+        "fieldValues": [
+          {
+            "FieldName": "Component1",
+            "Value": "100"
+          },
+          {
+            "FieldName": "ComponentType1",
+            "Value": "PES"
+          },
+          {
+            "FieldName": "Layer1",
+            "Value": "Outer/Facing"
+          },
+          {
+            "FieldName": "Component2",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType2",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer2",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component3",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType3",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer3",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component4",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType4",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer4",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component5",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType5",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer5",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component6",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType6",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer6",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component7",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType7",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer7",
+            "Value": ""
+          }
+        ]
+      },
+      {
+        "subEntity": "supplierInformation",
+        "fieldValues": [
+          {
+            "FieldName": "Code",
+            "Value": "CHAOYI"
+          },
+          {
+            "FieldName": "Agent",
+            "Value": ""
+          },
+          {
+            "FieldName": "UserDefinedField3",
+            "Value": ""
+          },
+          {
+            "FieldName": "PriceUOMId",
+            "Value": ""
+          },
+          {
+            "FieldName": "PurcPrice",
+            "Value": ""
+          },
+          {
+            "FieldName": "PurcCurrId",
+            "Value": "RMB"
+          },
+          {
+            "FieldName": "LeadTime",
+            "Value": ""
+          },
+          {
+            "FieldName": "LeadTimeUOMId",
+            "Value": ""
+          },
+          {
+            "FieldName": "CountryId",
+            "Value": ""
+          },
+          {
+            "FieldName": "MinOrdQty",
+            "Value": ""
+          },
+          {
+            "FieldName": "MinOrdQtyUOMId",
+            "Value": ""
+          },
+          {
+            "FieldName": "MinOrdQtyPerColor",
+            "Value": "500"
+          },
+          {
+            "FieldName": "MinOrdQtyPerColorUOMId",
+            "Value": ""
+          },
+          {
+            "FieldName": "SampMinQty",
+            "Value": ""
+          },
+          {
+            "FieldName": "SampMinQtyUOMId",
+            "Value": ""
+          },
+          {
+            "FieldName": "SampPrice",
+            "Value": "31.5"
+          },
+          {
+            "FieldName": "SampPriceCurrId",
+            "Value": "RMB"
+          },
+          {
+            "FieldName": "UOMId",
+            "Value": "rmb/y"
+          }
+        ]
+      }
+    ]
+  },
+  "materialColors": [],
+  "materialConstruction": {
+    "fieldValues": [
+      {
+        "FieldName": "Courses",
+        "Value": ""
+      },
+      {
+        "FieldName": "Wales",
+        "Value": ""
+      },
+      {
+        "FieldName": "Gauge",
+        "Value": ""
+      },
+      {
+        "FieldName": "ShrinkageWidth",
+        "Value": ""
+      },
+      {
+        "FieldName": "ShrinkageLength",
+        "Value": ""
+      },
+      {
+        "FieldName": "WarpCount",
+        "Value": ""
+      },
+      {
+        "FieldName": "WarpYarnType",
+        "Value": ""
+      },
+      {
+        "FieldName": "WeftCount",
+        "Value": ""
+      },
+      {
+        "FieldName": "WeftYarnType",
+        "Value": ""
+      },
+      {
+        "FieldName": "Width/Unit",
+        "Value": "140"
+      },
+      {
+        "FieldName": "Width/Unit UOM",
+        "Value": "Cm"
+      },
+      {
+        "FieldName": "CuttableWidth/Unit",
+        "Value": "135"
+      },
+      {
+        "FieldName": "CuttableWidth/Unit UOM",
+        "Value": "Cm"
+      },
+      {
+        "FieldName": "Weight/Unit",
+        "Value": ""
+      },
+      {
+        "FieldName": "Weight/Unit UOM",
+        "Value": ""
+      },
+      {
+        "FieldName": "BeforeWashNetWeight",
+        "Value": ""
+      },
+      {
+        "FieldName": "BeforeWashNetWeightUOM",
+        "Value": ""
+      },
+      {
+        "FieldName": "AfterWashNetWeight",
+        "Value": ""
+      },
+      {
+        "FieldName": "AfterWashNetWeightUOM",
+        "Value": ""
+      },
+      {
+        "FieldName": "Repeat Height/Unit",
+        "Value": ""
+      },
+      {
+        "FieldName": "RepeatHeight/UnitUOM",
+        "Value": ""
+      },
+      {
+        "FieldName": "RepeatWidth/Unit",
+        "Value": ""
+      },
+      {
+        "FieldName": "RepeatWidth/UnitUOM",
+        "Value": ""
+      },
+      {
+        "FieldName": "Construction",
+        "Value": ""
+      },
+      {
+        "FieldName": "Placement",
+        "Value": ""
+      }
+    ],
+    "subEntities": [
+      {
+        "subEntity": "MaterialFinish",
+        "fieldValues": [
+          {
+            "FieldName": "Finish",
+            "Value": ""
+          }
+        ]
+      }
+    ]
+  },
+  "materialYarn": {
+    "fieldValues": [
+      {
+        "FieldName": "YarnSize",
+        "Value": ""
+      },
+      {
+        "FieldName": "YarnSize-Fill",
+        "Value": ""
+      },
+      {
+        "FieldName": "YarnType",
+        "Value": ""
+      },
+      {
+        "FieldName": "YarnDyeingMethod",
+        "Value": ""
+      }
+    ],
+    "subEntities": []
+  },
+  "materialcare": []
+}

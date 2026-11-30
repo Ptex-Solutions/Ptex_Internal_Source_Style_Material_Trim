@@ -1,0 +1,12 @@
+
+File Name : <Material_Import_Template.xlsx>  Error/Warning: Input string was not in a correct format. File has failedTime:-04-08-2022 12:23:25
+
+ File Name:<Material_Import_Template.xlsx> Error/Warning: Json file not created for Material Number:[SK100] Some Layer's value's are null some are not null  Time:-04-08-2022 15:25:53
+
+ File Name:<Material_Import_Template.xlsx> Error/Warning: Json file not created for Material Number:[SK102] and Row Number:[3] and Column [Type] because Component1 Type is blank   Time:-04-08-2022 15:25:53
+
+ File Name:<Material_Import_Template.xlsx> Error/Warning: Json file not created for Material Number:[SK102] Some Layer's value's are null some are not null  Time:-04-08-2022 15:25:53
+
+ File Name:<Material_Import_Template.xlsx> Error/Warning: Json file not created for Material Number:[SK103] and Row Number:[4] and Column [Type_3] because Component4% is blank   Time:-04-08-2022 15:25:53
+
+ File Name:<Material_Import_Template.xlsx> Error/Warning: Json file not created for Material Number:[SK103] Some Layer's value's are null some are not null  Time:-04-08-2022 15:25:53

@@ -1,0 +1,625 @@
+{
+  "materialInfo": {
+    "fieldValues": [
+      {
+        "FieldName": "MaterialCode",
+        "Value": "SKBM001"
+      },
+      {
+        "FieldName": "Season",
+        "Value": "SS24"
+      },
+      {
+        "FieldName": "MaterialName",
+        "Value": "Fleece Knit"
+      },
+      {
+        "FieldName": "Brand",
+        "Value": "In For"
+      },
+      {
+        "FieldName": "Description",
+        "Value": "ABC Fleece Knits"
+      },
+      {
+        "FieldName": "Division",
+        "Value": "Apparel"
+      },
+      {
+        "FieldName": "Status",
+        "Value": "In Concept"
+      },
+      {
+        "FieldName": "Deliveries",
+        "Value": "1st Deli"
+      },
+      {
+        "FieldName": "MainCategory",
+        "Value": "Textile"
+      },
+      {
+        "FieldName": "Category",
+        "Value": "Woven (SD)"
+      },
+      {
+        "FieldName": "CategoryGroup",
+        "Value": "Basket Weave"
+      },
+      {
+        "FieldName": "MaterialType",
+        "Value": "Textile"
+      },
+      {
+        "FieldName": "QuantityUOM",
+        "Value": "Yd"
+      },
+      {
+        "FieldName": "UserDefinedField1",
+        "Value": "Material UDF1"
+      },
+      {
+        "FieldName": "UserDefinedField2",
+        "Value": "Material UDF2"
+      },
+      {
+        "FieldName": "UserDefinedField4",
+        "Value": "Material UDF4"
+      },
+      {
+        "FieldName": "UserDefinedField5",
+        "Value": "Material UDF5"
+      },
+      {
+        "FieldName": "UserDefinedField6",
+        "Value": "Material UDF6"
+      },
+      {
+        "FieldName": "UserDefinedField7",
+        "Value": "Material UDF7"
+      },
+      {
+        "FieldName": "UserDefinedField8",
+        "Value": "User Defined 1"
+      },
+      {
+        "FieldName": "UserDefinedField9",
+        "Value": "User Defined 1"
+      },
+      {
+        "FieldName": "UserDefinedField10",
+        "Value": "User Defined 1"
+      },
+      {
+        "FieldName": "UserDefinedField11",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField12",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField13",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField14",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField15",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField16",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField17",
+        "Value": ""
+      },
+      {
+        "FieldName": "FreeField1",
+        "Value": "Free Field 1 "
+      },
+      {
+        "FieldName": "FreeField2",
+        "Value": "Free Field 2 "
+      },
+      {
+        "FieldName": "FreeField3",
+        "Value": "Free Field 3 "
+      },
+      {
+        "FieldName": "FreeField4",
+        "Value": "Free Field 4 "
+      },
+      {
+        "FieldName": "Mill",
+        "Value": "K. Nit Factory"
+      },
+      {
+        "FieldName": "Placement",
+        "Value": "Upper"
+      },
+      {
+        "FieldName": "ItemType",
+        "Value": "Materials"
+      },
+      {
+        "FieldName": "Waste%",
+        "Value": "10"
+      },
+      {
+        "FieldName": "Finish",
+        "Value": ""
+      },
+      {
+        "FieldName": "Certificate",
+        "Value": "RWS"
+      },
+      {
+        "FieldName": "CriticalMaterial",
+        "Value": "Yes"
+      },
+      {
+        "FieldName": "ChemicalWarning",
+        "Value": "Yes"
+      },
+      {
+        "FieldName": "DiscreteItem",
+        "Value": "No"
+      },
+      {
+        "FieldName": "HTSCode",
+        "Value": "6105.10.00"
+      },
+      {
+        "FieldName": "DateField1",
+        "Value": ""
+      },
+      {
+        "FieldName": "DateField2",
+        "Value": ""
+      },
+      {
+        "FieldName": "Notes",
+        "Value": "PQR"
+      },
+      {
+        "FieldName": "TemplateItem",
+        "Value": "Yes"
+      },
+      {
+        "FieldName": "NumericValue1",
+        "Value": "97.00021"
+      },
+      {
+        "FieldName": "Designer",
+        "Value": "Karuna Singh"
+      },
+      {
+        "FieldName": "Colorist",
+        "Value": "Sunil Kumar"
+      },
+      {
+        "FieldName": "RawMaterialManager",
+        "Value": "Lakshmi Kanakamu"
+      },
+      {
+        "FieldName": "Responsible",
+        "Value": "Roshan chaudhari"
+      },
+      {
+        "FieldName": "CreatedBy",
+        "Value": "Roshan chaudhari"
+      },
+      {
+        "FieldName": "ModifiedBy",
+        "Value": ""
+      },
+      {
+        "FieldName": "CreateDate",
+        "Value": "10/01/2024"
+      },
+      {
+        "FieldName": "LastModified",
+        "Value": "10/01/2024"
+      },
+      {
+        "FieldName": "IsSetAsMainSupplier",
+        "Value": true
+      },
+      {
+        "FieldName": "MainSupplier",
+        "Value": "Bella Footwear"
+      },
+      {
+        "FieldName": "EIM Score",
+        "Value": "Red"
+      }
+    ],
+    "subEntities": [
+      {
+        "subEntity": "composition",
+        "fieldValues": [
+          {
+            "FieldName": "Component1",
+            "Value": "100"
+          },
+          {
+            "FieldName": "ComponentType1",
+            "Value": "Cotton"
+          },
+          {
+            "FieldName": "Layer1",
+            "Value": "Membrane"
+          },
+          {
+            "FieldName": "Component2",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType2",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer2",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component3",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType3",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer3",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component4",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType4",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer4",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component5",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType5",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer5",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component6",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType6",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer6",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component7",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType7",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer7",
+            "Value": ""
+          }
+        ]
+      },
+      {
+        "subEntity": "supplierInformation",
+        "fieldValues": [
+          {
+            "FieldName": "Code",
+            "Value": "Bella Footwear"
+          },
+          {
+            "FieldName": "Agent",
+            "Value": "Agent Mell"
+          },
+          {
+            "FieldName": "UserDefinedField3",
+            "Value": "Material UDF3"
+          },
+          {
+            "FieldName": "PriceUOMId",
+            "Value": "Case"
+          },
+          {
+            "FieldName": "PurcPrice",
+            "Value": "23"
+          },
+          {
+            "FieldName": "PurcCurrId",
+            "Value": "USD"
+          },
+          {
+            "FieldName": "LeadTime",
+            "Value": "55"
+          },
+          {
+            "FieldName": "LeadTimeUOMId",
+            "Value": "Case"
+          },
+          {
+            "FieldName": "CountryId",
+            "Value": "Italy"
+          },
+          {
+            "FieldName": "MinOrdQty",
+            "Value": "30"
+          },
+          {
+            "FieldName": "MinOrdQtyUOMId",
+            "Value": "Crt"
+          },
+          {
+            "FieldName": "MinOrdQtyPerColor",
+            "Value": "35"
+          },
+          {
+            "FieldName": "MinOrdQtyPerColorUOMId",
+            "Value": "Kit"
+          },
+          {
+            "FieldName": "SampMinQty",
+            "Value": ""
+          },
+          {
+            "FieldName": "SampMinQtyUOMId",
+            "Value": ""
+          },
+          {
+            "FieldName": "SampPrice",
+            "Value": ""
+          },
+          {
+            "FieldName": "SampPriceCurrId",
+            "Value": ""
+          },
+          {
+            "FieldName": "UOMId",
+            "Value": ""
+          }
+        ]
+      }
+    ]
+  },
+  "materialColors": [
+    {
+      "FieldValues": [
+        {
+          "FieldName": "Main",
+          "Value": "Yes"
+        },
+        {
+          "FieldName": "Code",
+          "Value": "F501"
+        },
+        {
+          "FieldName": "Name",
+          "Value": "Mystic Blue"
+        },
+        {
+          "FieldName": "Description",
+          "Value": "Cloud Mystic Blue"
+        },
+        {
+          "FieldName": "Type",
+          "Value": "Single"
+        },
+        {
+          "FieldName": "Status",
+          "Value": "In Concept"
+        },
+        {
+          "FieldName": "Pantone",
+          "Value": "19-03 TCX"
+        },
+        {
+          "FieldName": "NRF",
+          "Value": "1"
+        },
+        {
+          "FieldName": "Shade",
+          "Value": "Dark"
+        },
+        {
+          "FieldName": "SubType",
+          "Value": "Solid"
+        },
+        {
+          "FieldName": "ColorFamily",
+          "Value": "Blues"
+        },
+        {
+          "FieldName": "Season",
+          "Value": ""
+        },
+        {
+          "FieldName": "ERPColorCode",
+          "Value": "BLU"
+        },
+        {
+          "FieldName": "Alt.ColorName",
+          "Value": "Jet Blue"
+        }
+      ],
+      "colorContent": null
+    }
+  ],
+  "materialConstruction": {
+    "fieldValues": [
+      {
+        "FieldName": "Courses",
+        "Value": "17"
+      },
+      {
+        "FieldName": "Wales",
+        "Value": "20"
+      },
+      {
+        "FieldName": "Gauge",
+        "Value": "45"
+      },
+      {
+        "FieldName": "ShrinkageWidth",
+        "Value": "1"
+      },
+      {
+        "FieldName": "ShrinkageLength",
+        "Value": "1"
+      },
+      {
+        "FieldName": "WarpCount",
+        "Value": "44"
+      },
+      {
+        "FieldName": "WarpYarnType",
+        "Value": "xxx Yarn Type"
+      },
+      {
+        "FieldName": "WeftCount",
+        "Value": "67"
+      },
+      {
+        "FieldName": "WeftYarnType",
+        "Value": "xxx Yarn Type"
+      },
+      {
+        "FieldName": "Width/Unit",
+        "Value": "65"
+      },
+      {
+        "FieldName": "Width/Unit UOM",
+        "Value": "Crt"
+      },
+      {
+        "FieldName": "CuttableWidth/Unit",
+        "Value": "40"
+      },
+      {
+        "FieldName": "CuttableWidth/Unit UOM",
+        "Value": "Ea"
+      },
+      {
+        "FieldName": "Weight/Unit",
+        "Value": "220"
+      },
+      {
+        "FieldName": "Weight/Unit UOM",
+        "Value": "Case"
+      },
+      {
+        "FieldName": "BeforeWashNetWeight",
+        "Value": "100"
+      },
+      {
+        "FieldName": "BeforeWashNetWeightUOM",
+        "Value": "Pc"
+      },
+      {
+        "FieldName": "AfterWashNetWeight",
+        "Value": "110"
+      },
+      {
+        "FieldName": "AfterWashNetWeightUOM",
+        "Value": "Ea"
+      },
+      {
+        "FieldName": "Repeat Height/Unit",
+        "Value": "30"
+      },
+      {
+        "FieldName": "RepeatHeight/UnitUOM",
+        "Value": "Crt"
+      },
+      {
+        "FieldName": "RepeatWidth/Unit",
+        "Value": "88"
+      },
+      {
+        "FieldName": "RepeatWidth/UnitUOM",
+        "Value": "Kit"
+      },
+      {
+        "FieldName": "Construction",
+        "Value": "Check the Count Carefully "
+      },
+      {
+        "FieldName": "Placement",
+        "Value": "Upper"
+      }
+    ],
+    "subEntities": [
+      {
+        "subEntity": "MaterialFinish",
+        "fieldValues": [
+          {
+            "FieldName": "Finish",
+            "Value": "Brushed"
+          }
+        ]
+      }
+    ]
+  },
+  "materialYarn": {
+    "fieldValues": [
+      {
+        "FieldName": "YarnSize",
+        "Value": "abc"
+      },
+      {
+        "FieldName": "YarnSize-Fill",
+        "Value": "ppp"
+      },
+      {
+        "FieldName": "YarnType",
+        "Value": "xxx Yarn Type"
+      },
+      {
+        "FieldName": "YarnDyeingMethod",
+        "Value": "Package Deying"
+      }
+    ],
+    "subEntities": []
+  },
+  "materialcare": [
+    {
+      "FieldValues": [],
+      "SubEntities": [
+        {
+          "subEntity": "MaterialCareSymbols",
+          "fieldValues": [
+            {
+              "FieldName": "CareCode",
+              "Value": "DRY040"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

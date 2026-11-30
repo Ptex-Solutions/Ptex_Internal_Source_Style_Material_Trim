@@ -1,0 +1,45 @@
+{
+	"ExtendedFieldList": [
+		{
+			"XMLELEMENTNAME": "Main Material Certificates",
+			"APIFIELDNAME": "fcfe2276-78f1-4248-9146-b722b0db6ab6",
+			"FIELDTYPE": "Text"
+		},
+		{
+			"XMLELEMENTNAME": "Min Qty Per Style",
+			"APIFIELDNAME": "1125de4d-3db2-405a-a399-cc9f7951fe35",
+			"FIELDTYPE": "Number"
+		},
+		{
+			"XMLELEMENTNAME": "Price Point",
+			"APIFIELDNAME": "dc6960e2-b601-4ac9-abce-0e85ac27c9ea",
+			"FIELDTYPE": "DropDown"
+		},
+		{
+			"XMLELEMENTNAME": "Profile",
+			"APIFIELDNAME": "dad6e2f9-d83d-44c7-b9bc-0e9c83966efc",
+			"FIELDTYPE": "DropDown"
+		},
+		{
+			"XMLELEMENTNAME": "Responsible Choice",
+			"APIFIELDNAME": "94eb49e2-7367-4a1c-be6e-584136c2c954",
+			"FIELDTYPE": "DropDown"
+		},
+		{
+			"XMLELEMENTNAME": "Sample Group",
+			"APIFIELDNAME": "6838e957-88ee-4156-b81f-e63a1fa31e0f",
+			"FIELDTYPE": "DropDown"
+		},
+		{
+			"XMLELEMENTNAME": "Style Certificate Level",
+			"APIFIELDNAME": "7868ad8e-debe-4d1c-b653-078066e57c9e",
+			"FIELDTYPE": "DropDown"
+		},
+		{
+			"XMLELEMENTNAME": "Certificate Number",
+			"APIFIELDNAME": "bea59954-90c5-40d8-9275-2482abc85f77",
+			"FIELDTYPE": "Text"
+		}
+		
+	]
+}

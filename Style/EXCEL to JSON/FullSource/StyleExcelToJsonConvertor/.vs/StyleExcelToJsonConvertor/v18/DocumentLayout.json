@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.47\\ASP\\EXCEL to JSON\\FullSource\\StyleExcelToJsonConvertor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{414154C1-BC0C-4156-9809-CC76EEC6F2AB}|StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor.csproj|d:\\bigdog\\vinay\\int\\styleimport\\int.sty.cr.cld.4276_v4.47\\asp\\excel to json\\fullsource\\styleexceltojsonconvertor\\styleexceltojsonconvertor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414154C1-BC0C-4156-9809-CC76EEC6F2AB}|StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor.csproj|solutionrelative:styleexceltojsonconvertor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414154C1-BC0C-4156-9809-CC76EEC6F2AB}|StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor.csproj|D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.47\\ASP\\EXCEL to JSON\\FullSource\\StyleExcelToJsonConvertor\\styleexceltojsonconvertor\\bin\\debug\\scripts\\exceltojsonfieldslist.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{414154C1-BC0C-4156-9809-CC76EEC6F2AB}|StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor.csproj|solutionrelative:styleexceltojsonconvertor\\bin\\debug\\scripts\\exceltojsonfieldslist.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414154C1-BC0C-4156-9809-CC76EEC6F2AB}|StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor.csproj|D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.47\\ASP\\EXCEL to JSON\\FullSource\\StyleExcelToJsonConvertor\\styleexceltojsonconvertor\\scripts\\exceltojsonfieldslist.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{414154C1-BC0C-4156-9809-CC76EEC6F2AB}|StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor.csproj|solutionrelative:styleexceltojsonconvertor\\scripts\\exceltojsonfieldslist.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414154C1-BC0C-4156-9809-CC76EEC6F2AB}|StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor.csproj|D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.47\\ASP\\EXCEL to JSON\\FullSource\\StyleExcelToJsonConvertor\\styleexceltojsonconvertor\\styleinboundclasses\\styleinboundroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414154C1-BC0C-4156-9809-CC76EEC6F2AB}|StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor.csproj|solutionrelative:styleexceltojsonconvertor\\styleinboundclasses\\styleinboundroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414154C1-BC0C-4156-9809-CC76EEC6F2AB}|StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor.csproj|D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.47\\ASP\\EXCEL to JSON\\FullSource\\StyleExcelToJsonConvertor\\styleexceltojsonconvertor\\styleinboundclasses\\stylesamplerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{414154C1-BC0C-4156-9809-CC76EEC6F2AB}|StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor.csproj|solutionrelative:styleexceltojsonconvertor\\styleinboundclasses\\stylesamplerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{414154C1-BC0C-4156-9809-CC76EEC6F2AB}|StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor.csproj|D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.47\\ASP\\EXCEL to JSON\\FullSource\\StyleExcelToJsonConvertor\\styleexceltojsonconvertor\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{414154C1-BC0C-4156-9809-CC76EEC6F2AB}|StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor.csproj|solutionrelative:styleexceltojsonconvertor\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StyleInboundRoot.cs",
+              "DocumentMoniker": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.47\\ASP\\EXCEL to JSON\\FullSource\\StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor\\StyleInboundClasses\\StyleInboundRoot.cs",
+              "RelativeDocumentMoniker": "StyleExcelToJsonConvertor\\StyleInboundClasses\\StyleInboundRoot.cs",
+              "ToolTip": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.47\\ASP\\EXCEL to JSON\\FullSource\\StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor\\StyleInboundClasses\\StyleInboundRoot.cs",
+              "RelativeToolTip": "StyleExcelToJsonConvertor\\StyleInboundClasses\\StyleInboundRoot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T06:28:26.033Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExcelToJsonFieldslist.json",
+              "DocumentMoniker": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.47\\ASP\\EXCEL to JSON\\FullSource\\StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor\\bin\\Debug\\Scripts\\ExcelToJsonFieldslist.json",
+              "RelativeDocumentMoniker": "StyleExcelToJsonConvertor\\bin\\Debug\\Scripts\\ExcelToJsonFieldslist.json",
+              "ToolTip": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.47\\ASP\\EXCEL to JSON\\FullSource\\StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor\\bin\\Debug\\Scripts\\ExcelToJsonFieldslist.json",
+              "RelativeToolTip": "StyleExcelToJsonConvertor\\bin\\Debug\\Scripts\\ExcelToJsonFieldslist.json",
+              "ViewState": "AgIAAJIKAAAAAAAAAAAmwLcKAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-05T07:27:03.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.47\\ASP\\EXCEL to JSON\\FullSource\\StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor\\App.config",
+              "RelativeDocumentMoniker": "StyleExcelToJsonConvertor\\App.config",
+              "ToolTip": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.47\\ASP\\EXCEL to JSON\\FullSource\\StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor\\App.config",
+              "RelativeToolTip": "StyleExcelToJsonConvertor\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-08-05T07:22:42.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ExcelToJsonFieldslist.json",
+              "DocumentMoniker": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.47\\ASP\\EXCEL to JSON\\FullSource\\StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor\\Scripts\\ExcelToJsonFieldslist.json",
+              "RelativeDocumentMoniker": "StyleExcelToJsonConvertor\\Scripts\\ExcelToJsonFieldslist.json",
+              "ToolTip": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.47\\ASP\\EXCEL to JSON\\FullSource\\StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor\\Scripts\\ExcelToJsonFieldslist.json",
+              "RelativeToolTip": "StyleExcelToJsonConvertor\\Scripts\\ExcelToJsonFieldslist.json",
+              "ViewState": "AgIAAJIKAAAAAAAAAAAmwLcKAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-05T04:15:30.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StyleSampleRequest.cs",
+              "DocumentMoniker": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.47\\ASP\\EXCEL to JSON\\FullSource\\StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor\\StyleInboundClasses\\StyleSampleRequest.cs",
+              "RelativeDocumentMoniker": "StyleExcelToJsonConvertor\\StyleInboundClasses\\StyleSampleRequest.cs",
+              "ToolTip": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.47\\ASP\\EXCEL to JSON\\FullSource\\StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor\\StyleInboundClasses\\StyleSampleRequest.cs",
+              "RelativeToolTip": "StyleExcelToJsonConvertor\\StyleInboundClasses\\StyleSampleRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T12:54:29.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.47\\ASP\\EXCEL to JSON\\FullSource\\StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor\\Program.cs",
+              "RelativeDocumentMoniker": "StyleExcelToJsonConvertor\\Program.cs",
+              "ToolTip": "D:\\Bigdog\\Vinay\\INT\\StyleImport\\INT.STY.CR.CLD.4276_V4.47\\ASP\\EXCEL to JSON\\FullSource\\StyleExcelToJsonConvertor\\StyleExcelToJsonConvertor\\Program.cs",
+              "RelativeToolTip": "StyleExcelToJsonConvertor\\Program.cs",
+              "ViewState": "AgIAAIQDAAAAAAAAAAAvwJgDAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T10:02:02.366Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

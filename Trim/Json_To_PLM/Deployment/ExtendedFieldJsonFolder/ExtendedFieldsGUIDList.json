@@ -1,0 +1,30 @@
+{
+  "ExtendedFieldList": [
+    {
+      "FieldName": "Price Bangladesh",
+      "APIFIELDNAME": "28fdee0a-367c-4ced-965e-73b3b5ef1efe",
+      "FieldType": "Text",
+     
+    },{
+      "FieldName": "Price China",
+      "APIFIELDNAME": "9ce8dc1c-ff4f-48fa-9272-dcf1f1b46e48",
+      "FieldType": "Text"
+    },
+    {
+      "FieldName": "Price India",
+      "APIFIELDNAME": "6ceea8bf-e7b7-4e94-8087-c7dcbd430df7",
+      "FieldType": "Text"
+    },
+    {
+      "FieldName": "Price Spain",
+      "APIFIELDNAME": "aa55ca4d-8da0-4149-bf17-9d2308f42abe",
+      "FieldType": "Text"
+    },
+    {
+      "FieldName": "Price Turkey",
+      "APIFIELDNAME": "7c63bc0f-30e9-4ee9-8b4f-c1c10b91f7dd",
+      "FieldType": "Text"
+    }
+    
+  ]
+}

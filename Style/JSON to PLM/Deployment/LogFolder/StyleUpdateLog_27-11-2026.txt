@@ -1,0 +1,4 @@
+
+File Name : StyleImport_Style Import Templates_xlsx_2_VMTEST09_2026-11-27-12-30-46-225.json Error: Style (Updated Information) cannot be imported.Error while saving size information(SizeCode should be unique or invalid). Time:-27-11-2026 16:46:48
+
+File Name : StyleImport_Style Import Templates_xlsx_2_VMTEST09_2026-11-27-12-30-46-225.json Error: Style cannot be imported.Unexpected character encountered while parsing value: <. Path '', line 0, position 0. in Style Colorways. Time:-27-11-2026 16:52:03

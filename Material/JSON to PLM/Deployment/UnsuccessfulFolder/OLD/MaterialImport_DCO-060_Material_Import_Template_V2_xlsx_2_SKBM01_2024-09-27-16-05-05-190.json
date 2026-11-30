@@ -1,0 +1,416 @@
+{
+  "materialInfo": {
+    "fieldValues": [
+      {
+        "FieldName": "MaterialCode",
+        "Value": "SajalTEST"
+      },
+      {
+        "FieldName": "Season",
+        "Value": "25AUWI"
+      },
+      {
+        "FieldName": "MaterialName",
+        "Value": "Test Mat 001"
+      },
+      {
+        "FieldName": "Brand",
+        "Value": "In For"
+      },
+      {
+        "FieldName": "Description",
+        "Value": "Odata 2 testing"
+      },
+      {
+        "FieldName": "Division",
+        "Value": "Apparel"
+      },
+      {
+        "FieldName": "Status",
+        "Value": "In Concept"
+      },
+      {
+        "FieldName": "Deliveries",
+        "Value": "1st Deli"
+      },
+      {
+        "FieldName": "MainCategory",
+        "Value": "Textile"
+      },
+      {
+        "FieldName": "Category",
+        "Value": "Knit (SD)"
+      },
+      {
+        "FieldName": "CategoryGroup",
+        "Value": "Fleece"
+      },
+      {
+        "FieldName": "MaterialType",
+        "Value": "Fiber"
+      },
+      {
+        "FieldName": "QuantityUOM",
+        "Value": "Yd"
+      },
+      {
+        "FieldName": "UserDefinedField1",
+        "Value": "Material UDF1"
+      },
+      {
+        "FieldName": "UserDefinedField2",
+        "Value": "Material UDF2"
+      },
+      {
+        "FieldName": "UserDefinedField4",
+        "Value": "Material UDF4"
+      },
+      {
+        "FieldName": "UserDefinedField5",
+        "Value": "Material UDF5"
+      },
+      {
+        "FieldName": "UserDefinedField6",
+        "Value": "Material UDF6"
+      },
+      {
+        "FieldName": "UserDefinedField7",
+        "Value": "Material UDF7"
+      },
+      {
+        "FieldName": "UserDefinedField8",
+        "Value": "User Defined 1"
+      },
+      {
+        "FieldName": "UserDefinedField9",
+        "Value": "User Defined 1"
+      },
+      {
+        "FieldName": "UserDefinedField10",
+        "Value": "User Defined 1"
+      },
+      {
+        "FieldName": "UserDefinedField11",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField12",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField13",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField14",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField15",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField16",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField17",
+        "Value": ""
+      },
+      {
+        "FieldName": "FreeField1",
+        "Value": "Free Field 1 "
+      },
+      {
+        "FieldName": "FreeField2",
+        "Value": "Free Field 2 "
+      },
+      {
+        "FieldName": "FreeField3",
+        "Value": "Free Field 3 "
+      },
+      {
+        "FieldName": "FreeField4",
+        "Value": "Free Field 4 "
+      },
+      {
+        "FieldName": "Mill",
+        "Value": "K. Nit Factory"
+      },
+      {
+        "FieldName": "Placement",
+        "Value": "Upper"
+      },
+      {
+        "FieldName": "ItemType",
+        "Value": "Materials"
+      },
+      {
+        "FieldName": "Waste%",
+        "Value": "10"
+      },
+      {
+        "FieldName": "Finish",
+        "Value": ""
+      },
+      {
+        "FieldName": "Certificate",
+        "Value": "RWS"
+      },
+      {
+        "FieldName": "CriticalMaterial",
+        "Value": "Yes"
+      },
+      {
+        "FieldName": "ChemicalWarning",
+        "Value": "Yes"
+      },
+      {
+        "FieldName": "DiscreteItem",
+        "Value": "No"
+      },
+      {
+        "FieldName": "HTSCode",
+        "Value": ""
+      },
+      {
+        "FieldName": "DateField1",
+        "Value": ""
+      },
+      {
+        "FieldName": "DateField2",
+        "Value": ""
+      },
+      {
+        "FieldName": "Notes",
+        "Value": "PQR"
+      },
+      {
+        "FieldName": "TemplateItem",
+        "Value": "Yes"
+      },
+      {
+        "FieldName": "NumericValue1",
+        "Value": "97.00021"
+      },
+      {
+        "FieldName": "Designer",
+        "Value": ""
+      },
+      {
+        "FieldName": "Colorist",
+        "Value": ""
+      },
+      {
+        "FieldName": "RawMaterialManager",
+        "Value": ""
+      },
+      {
+        "FieldName": "Responsible",
+        "Value": ""
+      },
+      {
+        "FieldName": "CreatedBy",
+        "Value": ""
+      },
+      {
+        "FieldName": "ModifiedBy",
+        "Value": ""
+      },
+      {
+        "FieldName": "CreateDate",
+        "Value": "09/27/2024"
+      },
+      {
+        "FieldName": "LastModified",
+        "Value": "09/27/2024"
+      },
+      {
+        "FieldName": "IsSetAsMainSupplier",
+        "Value": true
+      },
+      {
+        "FieldName": "MainSupplier",
+        "Value": ""
+      }
+    ],
+    "subEntities": [
+      {
+        "subEntity": "composition",
+        "fieldValues": [
+          {
+            "FieldName": "Component1",
+            "Value": "100"
+          },
+          {
+            "FieldName": "ComponentType1",
+            "Value": "Cotton"
+          },
+          {
+            "FieldName": "Layer1",
+            "Value": "Membrane"
+          },
+          {
+            "FieldName": "Component2",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType2",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer2",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component3",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType3",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer3",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component4",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType4",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer4",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component5",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType5",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer5",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component6",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType6",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer6",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component7",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType7",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer7",
+            "Value": ""
+          }
+        ]
+      },
+      {
+        "subEntity": "supplierInformation",
+        "fieldValues": [
+          {
+            "FieldName": "Code",
+            "Value": ""
+          },
+          {
+            "FieldName": "Agent",
+            "Value": ""
+          },
+          {
+            "FieldName": "UserDefinedField3",
+            "Value": "Material UDF3"
+          },
+          {
+            "FieldName": "PriceUOMId",
+            "Value": "Case"
+          },
+          {
+            "FieldName": "PurcPrice",
+            "Value": "23"
+          },
+          {
+            "FieldName": "PurcCurrId",
+            "Value": "USD"
+          },
+          {
+            "FieldName": "LeadTime",
+            "Value": "55"
+          },
+          {
+            "FieldName": "LeadTimeUOMId",
+            "Value": "Case"
+          },
+          {
+            "FieldName": "CountryId",
+            "Value": "Italy"
+          },
+          {
+            "FieldName": "MinOrdQty",
+            "Value": "30"
+          },
+          {
+            "FieldName": "MinOrdQtyUOMId",
+            "Value": "Crt"
+          },
+          {
+            "FieldName": "MinOrdQtyPerColor",
+            "Value": "35"
+          },
+          {
+            "FieldName": "MinOrdQtyPerColorUOMId",
+            "Value": "Kit"
+          },
+          {
+            "FieldName": "SampMinQty",
+            "Value": ""
+          },
+          {
+            "FieldName": "SampMinQtyUOMId",
+            "Value": ""
+          },
+          {
+            "FieldName": "SampPrice",
+            "Value": ""
+          },
+          {
+            "FieldName": "SampPriceCurrId",
+            "Value": ""
+          },
+          {
+            "FieldName": "UOMId",
+            "Value": ""
+          }
+        ]
+      }
+    ]
+  },
+  "materialColors": [],
+  "materialConstruction": {
+    "fieldValues": [],
+    "subEntities": []
+  },
+  "materialYarn": {
+    "fieldValues": [],
+    "subEntities": []
+  },
+  "materialcare": []
+}

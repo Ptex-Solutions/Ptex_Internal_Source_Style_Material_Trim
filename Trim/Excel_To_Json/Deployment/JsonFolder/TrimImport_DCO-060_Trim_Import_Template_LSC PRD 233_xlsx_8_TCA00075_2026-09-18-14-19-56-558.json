@@ -1,0 +1,346 @@
+{
+  "TrimOverview": {
+    "FieldValues": [
+      {
+        "FieldName": "Number",
+        "Value": "TCA00075"
+      },
+      {
+        "FieldName": "MaterialType",
+        "Value": ""
+      },
+      {
+        "FieldName": "Name",
+        "Value": ""
+      },
+      {
+        "FieldName": "Season",
+        "Value": ""
+      },
+      {
+        "FieldName": "Description",
+        "Value": ""
+      },
+      {
+        "FieldName": "Brand",
+        "Value": ""
+      },
+      {
+        "FieldName": "Status",
+        "Value": "Design development phase"
+      },
+      {
+        "FieldName": "Division",
+        "Value": ""
+      },
+      {
+        "FieldName": "MainCategory",
+        "Value": ""
+      },
+      {
+        "FieldName": "Category",
+        "Value": ""
+      },
+      {
+        "FieldName": "CategoryGroup",
+        "Value": ""
+      },
+      {
+        "FieldName": "QuantityUOM",
+        "Value": ""
+      },
+      {
+        "FieldName": "Deliveries",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField1",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField2",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField3",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField4",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField8",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField9",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField10",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField11",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField12",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField13",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField14",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField15",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField16",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefined Field17",
+        "Value": ""
+      },
+      {
+        "FieldName": "FreeField1",
+        "Value": ""
+      },
+      {
+        "FieldName": "FreeField2",
+        "Value": ""
+      },
+      {
+        "FieldName": "FreeField3",
+        "Value": ""
+      },
+      {
+        "FieldName": "FreeField4",
+        "Value": ""
+      },
+      {
+        "FieldName": "Mill",
+        "Value": ""
+      },
+      {
+        "FieldName": "CriticalMaterial",
+        "Value": ""
+      },
+      {
+        "FieldName": "ChemicalWarning",
+        "Value": ""
+      },
+      {
+        "FieldName": "DiscreteItem",
+        "Value": ""
+      },
+      {
+        "FieldName": "Waste%",
+        "Value": ""
+      },
+      {
+        "FieldName": "Certificate",
+        "Value": ""
+      },
+      {
+        "FieldName": "ItemType",
+        "Value": ""
+      },
+      {
+        "FieldName": "DateField1",
+        "Value": ""
+      },
+      {
+        "FieldName": "DateField2",
+        "Value": ""
+      },
+      {
+        "FieldName": "HTSCode",
+        "Value": ""
+      },
+      {
+        "FieldName": "Notes",
+        "Value": "."
+      },
+      {
+        "FieldName": "NumericValue1",
+        "Value": ""
+      },
+      {
+        "FieldName": "Designer",
+        "Value": ""
+      },
+      {
+        "FieldName": "Colorist",
+        "Value": ""
+      },
+      {
+        "FieldName": "TrimMaster",
+        "Value": ""
+      },
+      {
+        "FieldName": "MainResponsible",
+        "Value": ""
+      },
+      {
+        "FieldName": "Createdby",
+        "Value": ""
+      },
+      {
+        "FieldName": "ModifiedBy",
+        "Value": ""
+      },
+      {
+        "FieldName": "CreateDate",
+        "Value": "06/13/2025"
+      },
+      {
+        "FieldName": "LastModified",
+        "Value": "09/18/2026"
+      },
+      {
+        "FieldName": "IsSetAsMainSupplier",
+        "Value": false
+      },
+      {
+        "FieldName": "Supplier",
+        "Value": ""
+      },
+      {
+        "FieldName": "Agent",
+        "Value": ""
+      },
+      {
+        "FieldName": "Operational",
+        "Value": null
+      },
+      {
+        "FieldName": "Trim Notes",
+        "Value": "300RMB/COL"
+      }
+    ],
+    "SubEntities": [
+      {
+        "subEntity": "TrimSupplier",
+        "FieldValues": [],
+        "SubEntities": null
+      },
+      {
+        "subEntity": "TrimConst",
+        "FieldValues": [
+          {
+            "FieldName": "Construction",
+            "Value": ""
+          },
+          {
+            "FieldName": "Finish",
+            "Value": ""
+          },
+          {
+            "FieldName": "Width",
+            "Value": ""
+          },
+          {
+            "FieldName": "WidthUOM",
+            "Value": ""
+          },
+          {
+            "FieldName": "Height",
+            "Value": ""
+          },
+          {
+            "FieldName": "HeightUOM",
+            "Value": ""
+          },
+          {
+            "FieldName": "Length",
+            "Value": ""
+          },
+          {
+            "FieldName": "LengthUOM",
+            "Value": ""
+          },
+          {
+            "FieldName": "Weight",
+            "Value": ""
+          },
+          {
+            "FieldName": "WeightUOM",
+            "Value": ""
+          },
+          {
+            "FieldName": "Placement",
+            "Value": ""
+          }
+        ],
+        "SubEntities": [
+          {
+            "subEntity": "TrimConstCont",
+            "FieldValues": [
+              {
+                "FieldName": "ComponentPercent1",
+                "Value": ""
+              },
+              {
+                "FieldName": "ComponentType1",
+                "Value": ""
+              },
+              {
+                "FieldName": "ComponentPercent2",
+                "Value": ""
+              },
+              {
+                "FieldName": "ComponentType2",
+                "Value": ""
+              },
+              {
+                "FieldName": "ComponentPercent3",
+                "Value": ""
+              },
+              {
+                "FieldName": "ComponentType3",
+                "Value": ""
+              },
+              {
+                "FieldName": "ComponentPercent4",
+                "Value": ""
+              },
+              {
+                "FieldName": "ComponentType4",
+                "Value": ""
+              },
+              {
+                "FieldName": "ComponentPercent5",
+                "Value": ""
+              },
+              {
+                "FieldName": "ComponentType5",
+                "Value": ""
+              },
+              {
+                "FieldName": "ComponentPercent6",
+                "Value": ""
+              },
+              {
+                "FieldName": "ComponentType6",
+                "Value": ""
+              }
+            ],
+            "SubEntities": null
+          }
+        ]
+      }
+    ]
+  },
+  "TrimColorway": [],
+  "TrimSizeRange": [],
+  "TrimWashCare": [],
+  "ExtraDetails": []
+}

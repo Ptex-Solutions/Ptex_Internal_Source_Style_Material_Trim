@@ -1,0 +1,44 @@
+{
+	"ExtendedFieldList": [
+		{
+			"XMLELEMENTNAME": "Tier-Level-1",
+			"APIFIELDNAME": "9699bc3f-a162-4a9f-ad00-2759ce34895f",
+			"FIELDTYPE": "DropDown"
+		},
+		{
+			"XMLELEMENTNAME": "Tier-Level-2",
+			"APIFIELDNAME": "e99dce07-6de4-4e1a-8d4a-4a5906a0367e",
+			"FIELDTYPE": "DropDown"
+		},
+		{
+			"XMLELEMENTNAME": "Tier-Level-3",
+			"APIFIELDNAME": "75d65419-4c69-4b14-8eb0-fde4b85b9941",
+			"FIELDTYPE": "DropDown"
+		},
+		{
+			"XMLELEMENTNAME": "Tier-Level-4",
+			"APIFIELDNAME": "359adf08-ca45-472e-b05a-8af8e8badfb4",
+			"FIELDTYPE": "DropDown"
+		},
+		{
+			"XMLELEMENTNAME": "Material Certificate1",
+			"APIFIELDNAME": "783084f3-1c7e-4140-a44c-e5c85e5d067a",
+			"FIELDTYPE": "DropDown"
+		},
+		{
+			"XMLELEMENTNAME": "Material Certificate2",
+			"APIFIELDNAME": "e34f2322-9640-4ee1-a41c-9958abbbd1c6",
+			"FIELDTYPE": "DropDown"
+		},
+		{
+			"XMLELEMENTNAME": "Material Certificate3",
+			"APIFIELDNAME": "bb31dbe7-324a-406c-9311-67ec4d04420a",
+			"FIELDTYPE": "DropDown"
+		},
+		{
+			"XMLELEMENTNAME": "Material Certificate4",
+			"APIFIELDNAME": "db67fbc0-bda7-40ec-b02f-a7fb7d958bf5",
+			"FIELDTYPE": "DropDown"
+		}
+	]
+}

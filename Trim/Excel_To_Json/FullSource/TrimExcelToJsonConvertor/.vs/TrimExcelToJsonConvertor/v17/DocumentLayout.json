@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Ravi Data Backup\\Ravi\\INTERNAL\\IMPORT\\INT.TRM.CR.CLD.4277_V2_05\\INT.TRM.CR.CLD.4277_V2_05\\ASP\\Excel_To_Json\\FullSource\\TrimExcelToJsonConvertor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6AD477-C98E-43E8-8671-45CA116D5B8A}|TrimExcelToJsonConvertor.csproj|c:\\ravi data backup\\ravi\\internal\\import\\int.trm.cr.cld.4277_v2_05\\int.trm.cr.cld.4277_v2_05\\asp\\excel_to_json\\fullsource\\trimexceltojsonconvertor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6AD477-C98E-43E8-8671-45CA116D5B8A}|TrimExcelToJsonConvertor.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6AD477-C98E-43E8-8671-45CA116D5B8A}|TrimExcelToJsonConvertor.csproj|c:\\ravi data backup\\ravi\\internal\\import\\int.trm.cr.cld.4277_v2_05\\int.trm.cr.cld.4277_v2_05\\asp\\excel_to_json\\fullsource\\trimexceltojsonconvertor\\triminboundclasses\\triminboundroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6AD477-C98E-43E8-8671-45CA116D5B8A}|TrimExcelToJsonConvertor.csproj|solutionrelative:triminboundclasses\\triminboundroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6AD477-C98E-43E8-8671-45CA116D5B8A}|TrimExcelToJsonConvertor.csproj|c:\\ravi data backup\\ravi\\internal\\import\\int.trm.cr.cld.4277_v2_05\\int.trm.cr.cld.4277_v2_05\\asp\\excel_to_json\\fullsource\\trimexceltojsonconvertor\\triminboundclasses\\trimextradetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6AD477-C98E-43E8-8671-45CA116D5B8A}|TrimExcelToJsonConvertor.csproj|solutionrelative:triminboundclasses\\trimextradetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6AD477-C98E-43E8-8671-45CA116D5B8A}|TrimExcelToJsonConvertor.csproj|c:\\ravi data backup\\ravi\\internal\\import\\int.trm.cr.cld.4277_v2_05\\int.trm.cr.cld.4277_v2_05\\asp\\excel_to_json\\fullsource\\trimexceltojsonconvertor\\triminboundclasses\\trimcolorway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6AD477-C98E-43E8-8671-45CA116D5B8A}|TrimExcelToJsonConvertor.csproj|solutionrelative:triminboundclasses\\trimcolorway.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6AD477-C98E-43E8-8671-45CA116D5B8A}|TrimExcelToJsonConvertor.csproj|c:\\ravi data backup\\ravi\\internal\\import\\int.trm.cr.cld.4277_v2_05\\int.trm.cr.cld.4277_v2_05\\asp\\excel_to_json\\fullsource\\trimexceltojsonconvertor\\triminboundclasses\\subentityinbound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6AD477-C98E-43E8-8671-45CA116D5B8A}|TrimExcelToJsonConvertor.csproj|solutionrelative:triminboundclasses\\subentityinbound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6AD477-C98E-43E8-8671-45CA116D5B8A}|TrimExcelToJsonConvertor.csproj|c:\\ravi data backup\\ravi\\internal\\import\\int.trm.cr.cld.4277_v2_05\\int.trm.cr.cld.4277_v2_05\\asp\\excel_to_json\\fullsource\\trimexceltojsonconvertor\\triminboundclasses\\subentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6AD477-C98E-43E8-8671-45CA116D5B8A}|TrimExcelToJsonConvertor.csproj|solutionrelative:triminboundclasses\\subentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6AD477-C98E-43E8-8671-45CA116D5B8A}|TrimExcelToJsonConvertor.csproj|c:\\ravi data backup\\ravi\\internal\\import\\int.trm.cr.cld.4277_v2_05\\int.trm.cr.cld.4277_v2_05\\asp\\excel_to_json\\fullsource\\trimexceltojsonconvertor\\scriptclasses\\fieldslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6AD477-C98E-43E8-8671-45CA116D5B8A}|TrimExcelToJsonConvertor.csproj|solutionrelative:scriptclasses\\fieldslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6AD477-C98E-43E8-8671-45CA116D5B8A}|TrimExcelToJsonConvertor.csproj|c:\\ravi data backup\\ravi\\internal\\import\\int.trm.cr.cld.4277_v2_05\\int.trm.cr.cld.4277_v2_05\\asp\\excel_to_json\\fullsource\\trimexceltojsonconvertor\\scriptclasses\\trimworkbookinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6AD477-C98E-43E8-8671-45CA116D5B8A}|TrimExcelToJsonConvertor.csproj|solutionrelative:scriptclasses\\trimworkbookinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC6AD477-C98E-43E8-8671-45CA116D5B8A}|TrimExcelToJsonConvertor.csproj|c:\\ravi data backup\\ravi\\internal\\import\\int.trm.cr.cld.4277_v2_05\\int.trm.cr.cld.4277_v2_05\\asp\\excel_to_json\\fullsource\\trimexceltojsonconvertor\\scriptclasses\\trimworkbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC6AD477-C98E-43E8-8671-45CA116D5B8A}|TrimExcelToJsonConvertor.csproj|solutionrelative:scriptclasses\\trimworkbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrimInboundRoot.cs",
+              "DocumentMoniker": "C:\\Ravi Data Backup\\Ravi\\INTERNAL\\IMPORT\\INT.TRM.CR.CLD.4277_V2_05\\INT.TRM.CR.CLD.4277_V2_05\\ASP\\Excel_To_Json\\FullSource\\TrimExcelToJsonConvertor\\TrimInboundClasses\\TrimInboundRoot.cs",
+              "RelativeDocumentMoniker": "TrimInboundClasses\\TrimInboundRoot.cs",
+              "ToolTip": "C:\\Ravi Data Backup\\Ravi\\INTERNAL\\IMPORT\\INT.TRM.CR.CLD.4277_V2_05\\INT.TRM.CR.CLD.4277_V2_05\\ASP\\Excel_To_Json\\FullSource\\TrimExcelToJsonConvertor\\TrimInboundClasses\\TrimInboundRoot.cs",
+              "RelativeToolTip": "TrimInboundClasses\\TrimInboundRoot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T06:55:46.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Trimextradetails.cs",
+              "DocumentMoniker": "C:\\Ravi Data Backup\\Ravi\\INTERNAL\\IMPORT\\INT.TRM.CR.CLD.4277_V2_05\\INT.TRM.CR.CLD.4277_V2_05\\ASP\\Excel_To_Json\\FullSource\\TrimExcelToJsonConvertor\\TrimInboundClasses\\Trimextradetails.cs",
+              "RelativeDocumentMoniker": "TrimInboundClasses\\Trimextradetails.cs",
+              "ToolTip": "C:\\Ravi Data Backup\\Ravi\\INTERNAL\\IMPORT\\INT.TRM.CR.CLD.4277_V2_05\\INT.TRM.CR.CLD.4277_V2_05\\ASP\\Excel_To_Json\\FullSource\\TrimExcelToJsonConvertor\\TrimInboundClasses\\Trimextradetails.cs",
+              "RelativeToolTip": "TrimInboundClasses\\Trimextradetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T06:55:45.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TrimColorway.cs",
+              "DocumentMoniker": "C:\\Ravi Data Backup\\Ravi\\INTERNAL\\IMPORT\\INT.TRM.CR.CLD.4277_V2_05\\INT.TRM.CR.CLD.4277_V2_05\\ASP\\Excel_To_Json\\FullSource\\TrimExcelToJsonConvertor\\TrimInboundClasses\\TrimColorway.cs",
+              "RelativeDocumentMoniker": "TrimInboundClasses\\TrimColorway.cs",
+              "ToolTip": "C:\\Ravi Data Backup\\Ravi\\INTERNAL\\IMPORT\\INT.TRM.CR.CLD.4277_V2_05\\INT.TRM.CR.CLD.4277_V2_05\\ASP\\Excel_To_Json\\FullSource\\TrimExcelToJsonConvertor\\TrimInboundClasses\\TrimColorway.cs",
+              "RelativeToolTip": "TrimInboundClasses\\TrimColorway.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T06:55:45.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SubEntityInbound.cs",
+              "DocumentMoniker": "C:\\Ravi Data Backup\\Ravi\\INTERNAL\\IMPORT\\INT.TRM.CR.CLD.4277_V2_05\\INT.TRM.CR.CLD.4277_V2_05\\ASP\\Excel_To_Json\\FullSource\\TrimExcelToJsonConvertor\\TrimInboundClasses\\SubEntityInbound.cs",
+              "RelativeDocumentMoniker": "TrimInboundClasses\\SubEntityInbound.cs",
+              "ToolTip": "C:\\Ravi Data Backup\\Ravi\\INTERNAL\\IMPORT\\INT.TRM.CR.CLD.4277_V2_05\\INT.TRM.CR.CLD.4277_V2_05\\ASP\\Excel_To_Json\\FullSource\\TrimExcelToJsonConvertor\\TrimInboundClasses\\SubEntityInbound.cs",
+              "RelativeToolTip": "TrimInboundClasses\\SubEntityInbound.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T06:55:43.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SubEntity.cs",
+              "DocumentMoniker": "C:\\Ravi Data Backup\\Ravi\\INTERNAL\\IMPORT\\INT.TRM.CR.CLD.4277_V2_05\\INT.TRM.CR.CLD.4277_V2_05\\ASP\\Excel_To_Json\\FullSource\\TrimExcelToJsonConvertor\\TrimInboundClasses\\SubEntity.cs",
+              "RelativeDocumentMoniker": "TrimInboundClasses\\SubEntity.cs",
+              "ToolTip": "C:\\Ravi Data Backup\\Ravi\\INTERNAL\\IMPORT\\INT.TRM.CR.CLD.4277_V2_05\\INT.TRM.CR.CLD.4277_V2_05\\ASP\\Excel_To_Json\\FullSource\\TrimExcelToJsonConvertor\\TrimInboundClasses\\SubEntity.cs",
+              "RelativeToolTip": "TrimInboundClasses\\SubEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T06:55:42.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Fieldslist.cs",
+              "DocumentMoniker": "C:\\Ravi Data Backup\\Ravi\\INTERNAL\\IMPORT\\INT.TRM.CR.CLD.4277_V2_05\\INT.TRM.CR.CLD.4277_V2_05\\ASP\\Excel_To_Json\\FullSource\\TrimExcelToJsonConvertor\\ScriptClasses\\Fieldslist.cs",
+              "RelativeDocumentMoniker": "ScriptClasses\\Fieldslist.cs",
+              "ToolTip": "C:\\Ravi Data Backup\\Ravi\\INTERNAL\\IMPORT\\INT.TRM.CR.CLD.4277_V2_05\\INT.TRM.CR.CLD.4277_V2_05\\ASP\\Excel_To_Json\\FullSource\\TrimExcelToJsonConvertor\\ScriptClasses\\Fieldslist.cs",
+              "RelativeToolTip": "ScriptClasses\\Fieldslist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T06:55:38.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TrimworkbookInfo.cs",
+              "DocumentMoniker": "C:\\Ravi Data Backup\\Ravi\\INTERNAL\\IMPORT\\INT.TRM.CR.CLD.4277_V2_05\\INT.TRM.CR.CLD.4277_V2_05\\ASP\\Excel_To_Json\\FullSource\\TrimExcelToJsonConvertor\\ScriptClasses\\TrimworkbookInfo.cs",
+              "RelativeDocumentMoniker": "ScriptClasses\\TrimworkbookInfo.cs",
+              "ToolTip": "C:\\Ravi Data Backup\\Ravi\\INTERNAL\\IMPORT\\INT.TRM.CR.CLD.4277_V2_05\\INT.TRM.CR.CLD.4277_V2_05\\ASP\\Excel_To_Json\\FullSource\\TrimExcelToJsonConvertor\\ScriptClasses\\TrimworkbookInfo.cs",
+              "RelativeToolTip": "ScriptClasses\\TrimworkbookInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T06:55:37.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Trimworkbook.cs",
+              "DocumentMoniker": "C:\\Ravi Data Backup\\Ravi\\INTERNAL\\IMPORT\\INT.TRM.CR.CLD.4277_V2_05\\INT.TRM.CR.CLD.4277_V2_05\\ASP\\Excel_To_Json\\FullSource\\TrimExcelToJsonConvertor\\ScriptClasses\\Trimworkbook.cs",
+              "RelativeDocumentMoniker": "ScriptClasses\\Trimworkbook.cs",
+              "ToolTip": "C:\\Ravi Data Backup\\Ravi\\INTERNAL\\IMPORT\\INT.TRM.CR.CLD.4277_V2_05\\INT.TRM.CR.CLD.4277_V2_05\\ASP\\Excel_To_Json\\FullSource\\TrimExcelToJsonConvertor\\ScriptClasses\\Trimworkbook.cs",
+              "RelativeToolTip": "ScriptClasses\\Trimworkbook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T06:55:35.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Ravi Data Backup\\Ravi\\INTERNAL\\IMPORT\\INT.TRM.CR.CLD.4277_V2_05\\INT.TRM.CR.CLD.4277_V2_05\\ASP\\Excel_To_Json\\FullSource\\TrimExcelToJsonConvertor\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Ravi Data Backup\\Ravi\\INTERNAL\\IMPORT\\INT.TRM.CR.CLD.4277_V2_05\\INT.TRM.CR.CLD.4277_V2_05\\ASP\\Excel_To_Json\\FullSource\\TrimExcelToJsonConvertor\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAIUBAAAAAAAAAAAIwAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T05:24:36.23Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

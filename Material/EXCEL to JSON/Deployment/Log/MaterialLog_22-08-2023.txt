@@ -1,0 +1,4 @@
+
+File Name : <DCO-060_Material_Import_Template.xlsx>  Error/Warning: The process cannot access the file 'D:\Ptex\Material\INT.MAT.CR.CLD.4278_V33-1\EXCEL to JSON\Deployment\SourceFolder\DCO-060_Material_Import_Template.xlsx' because it is being used by another process. File has failedTime:-22/08/2023 11:05:29
+
+File Name : <DCO-060_Material_Import_Template.xlsx>  Error/Warning: The process cannot access the file 'D:\Ptex\Material\INT.MAT.CR.CLD.4278_V33-1\EXCEL to JSON\Deployment\SourceFolder\DCO-060_Material_Import_Template.xlsx' because it is being used by another process. File has failedTime:-22/08/2023 11:07:05

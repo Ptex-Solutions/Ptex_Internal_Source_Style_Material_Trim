@@ -1,0 +1,610 @@
+{
+  "materialInfo": {
+    "fieldValues": [
+      {
+        "FieldName": "MaterialCode",
+        "Value": "CLWOV11938"
+      },
+      {
+        "FieldName": "Season",
+        "Value": ""
+      },
+      {
+        "FieldName": "MaterialName",
+        "Value": "W/Denim 70%USCTP Cotton 30% Recycle Cotton/CJ56127-4 hot (Black/White)"
+      },
+      {
+        "FieldName": "Brand",
+        "Value": "Itfas"
+      },
+      {
+        "FieldName": "Description",
+        "Value": ""
+      },
+      {
+        "FieldName": "Division",
+        "Value": "Woven"
+      },
+      {
+        "FieldName": "Status",
+        "Value": "Design"
+      },
+      {
+        "FieldName": "Deliveries",
+        "Value": ""
+      },
+      {
+        "FieldName": "MainCategory",
+        "Value": "Textile"
+      },
+      {
+        "FieldName": "Category",
+        "Value": "Woven"
+      },
+      {
+        "FieldName": "CategoryGroup",
+        "Value": "Denim"
+      },
+      {
+        "FieldName": "MaterialType",
+        "Value": ""
+      },
+      {
+        "FieldName": "QuantityUOM",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField1",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField2",
+        "Value": "3/1 RHT"
+      },
+      {
+        "FieldName": "UserDefinedField4",
+        "Value": "Imported"
+      },
+      {
+        "FieldName": "UserDefinedField5",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField6",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField7",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField8",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField9",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField10",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField11",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField12",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField13",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField14",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField15",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField16",
+        "Value": ""
+      },
+      {
+        "FieldName": "UserDefinedField17",
+        "Value": ""
+      },
+      {
+        "FieldName": "FreeField1",
+        "Value": ""
+      },
+      {
+        "FieldName": "FreeField2",
+        "Value": "CJ56127-4 hot (Black/White)"
+      },
+      {
+        "FieldName": "FreeField3",
+        "Value": ""
+      },
+      {
+        "FieldName": "FreeField4",
+        "Value": ""
+      },
+      {
+        "FieldName": "Mill",
+        "Value": ""
+      },
+      {
+        "FieldName": "Placement",
+        "Value": ""
+      },
+      {
+        "FieldName": "ItemType",
+        "Value": "A02"
+      },
+      {
+        "FieldName": "Waste%",
+        "Value": ""
+      },
+      {
+        "FieldName": "Finish",
+        "Value": ""
+      },
+      {
+        "FieldName": "Certificate",
+        "Value": ""
+      },
+      {
+        "FieldName": "CriticalMaterial",
+        "Value": ""
+      },
+      {
+        "FieldName": "ChemicalWarning",
+        "Value": ""
+      },
+      {
+        "FieldName": "DiscreteItem",
+        "Value": ""
+      },
+      {
+        "FieldName": "HTSCode",
+        "Value": ""
+      },
+      {
+        "FieldName": "DateField1",
+        "Value": ""
+      },
+      {
+        "FieldName": "DateField2",
+        "Value": ""
+      },
+      {
+        "FieldName": "Notes",
+        "Value": ""
+      },
+      {
+        "FieldName": "TemplateItem",
+        "Value": ""
+      },
+      {
+        "FieldName": "NumericValue1",
+        "Value": ""
+      },
+      {
+        "FieldName": "Designer",
+        "Value": ""
+      },
+      {
+        "FieldName": "Colorist",
+        "Value": ""
+      },
+      {
+        "FieldName": "RawMaterialManager",
+        "Value": ""
+      },
+      {
+        "FieldName": "Responsible",
+        "Value": ""
+      },
+      {
+        "FieldName": "CreatedBy",
+        "Value": ""
+      },
+      {
+        "FieldName": "ModifiedBy",
+        "Value": ""
+      },
+      {
+        "FieldName": "CreateDate",
+        "Value": "11/18/2026"
+      },
+      {
+        "FieldName": "LastModified",
+        "Value": "11/18/2026"
+      },
+      {
+        "FieldName": "IsSetAsMainSupplier",
+        "Value": true
+      },
+      {
+        "FieldName": "MainSupplier",
+        "Value": "CREATING DENIM"
+      },
+      {
+        "FieldName": "Finish Text",
+        "Value": "REGULAR"
+      }
+    ],
+    "subEntities": [
+      {
+        "subEntity": "composition",
+        "fieldValues": [
+          {
+            "FieldName": "Component1",
+            "Value": "70"
+          },
+          {
+            "FieldName": "ComponentType1",
+            "Value": "USCTP Cotton"
+          },
+          {
+            "FieldName": "Layer1",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component2",
+            "Value": "30"
+          },
+          {
+            "FieldName": "ComponentType2",
+            "Value": "Recycle Cotton"
+          },
+          {
+            "FieldName": "Layer2",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component3",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType3",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer3",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component4",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType4",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer4",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component5",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType5",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer5",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component6",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType6",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer6",
+            "Value": ""
+          },
+          {
+            "FieldName": "Component7",
+            "Value": ""
+          },
+          {
+            "FieldName": "ComponentType7",
+            "Value": ""
+          },
+          {
+            "FieldName": "Layer7",
+            "Value": ""
+          }
+        ]
+      },
+      {
+        "subEntity": "supplierInformation",
+        "fieldValues": [
+          {
+            "FieldName": "Code",
+            "Value": "CREATING DENIM"
+          },
+          {
+            "FieldName": "Agent",
+            "Value": ""
+          },
+          {
+            "FieldName": "UserDefinedField3",
+            "Value": ""
+          },
+          {
+            "FieldName": "PriceUOMId",
+            "Value": ""
+          },
+          {
+            "FieldName": "PurcPrice",
+            "Value": "0"
+          },
+          {
+            "FieldName": "PurcCurrId",
+            "Value": "USD"
+          },
+          {
+            "FieldName": "LeadTime",
+            "Value": ""
+          },
+          {
+            "FieldName": "LeadTimeUOMId",
+            "Value": ""
+          },
+          {
+            "FieldName": "CountryId",
+            "Value": "CHINA"
+          },
+          {
+            "FieldName": "MinOrdQty",
+            "Value": "5000"
+          },
+          {
+            "FieldName": "MinOrdQtyUOMId",
+            "Value": "Yds"
+          },
+          {
+            "FieldName": "MinOrdQtyPerColor",
+            "Value": ""
+          },
+          {
+            "FieldName": "MinOrdQtyPerColorUOMId",
+            "Value": ""
+          },
+          {
+            "FieldName": "SampMinQty",
+            "Value": ""
+          },
+          {
+            "FieldName": "SampMinQtyUOMId",
+            "Value": ""
+          },
+          {
+            "FieldName": "SampPrice",
+            "Value": ""
+          },
+          {
+            "FieldName": "SampPriceCurrId",
+            "Value": ""
+          },
+          {
+            "FieldName": "UOMId",
+            "Value": ""
+          }
+        ]
+      }
+    ]
+  },
+  "materialColors": [
+    {
+      "FieldValues": [
+        {
+          "FieldName": "Main",
+          "Value": "Yes"
+        },
+        {
+          "FieldName": "Code",
+          "Value": "0001"
+        },
+        {
+          "FieldName": "Name",
+          "Value": "BLACK/WHITE"
+        },
+        {
+          "FieldName": "Description",
+          "Value": ""
+        },
+        {
+          "FieldName": "Type",
+          "Value": ""
+        },
+        {
+          "FieldName": "Status",
+          "Value": ""
+        },
+        {
+          "FieldName": "Pantone",
+          "Value": ""
+        },
+        {
+          "FieldName": "NRF",
+          "Value": ""
+        },
+        {
+          "FieldName": "Shade",
+          "Value": ""
+        },
+        {
+          "FieldName": "SubType",
+          "Value": ""
+        },
+        {
+          "FieldName": "ColorFamily",
+          "Value": ""
+        },
+        {
+          "FieldName": "Season",
+          "Value": ""
+        },
+        {
+          "FieldName": "ERPColorCode",
+          "Value": ""
+        },
+        {
+          "FieldName": "Alt.ColorName",
+          "Value": ""
+        }
+      ],
+      "colorContent": null
+    }
+  ],
+  "materialConstruction": {
+    "fieldValues": [
+      {
+        "FieldName": "Courses",
+        "Value": ""
+      },
+      {
+        "FieldName": "Wales",
+        "Value": ""
+      },
+      {
+        "FieldName": "Gauge",
+        "Value": ""
+      },
+      {
+        "FieldName": "ShrinkageWidth",
+        "Value": "4"
+      },
+      {
+        "FieldName": "ShrinkageLength",
+        "Value": "4"
+      },
+      {
+        "FieldName": "WarpCount",
+        "Value": ""
+      },
+      {
+        "FieldName": "WarpYarnType",
+        "Value": ""
+      },
+      {
+        "FieldName": "WeftCount",
+        "Value": ""
+      },
+      {
+        "FieldName": "WeftYarnType",
+        "Value": ""
+      },
+      {
+        "FieldName": "Width/Unit",
+        "Value": "67"
+      },
+      {
+        "FieldName": "Width/Unit UOM",
+        "Value": "Inches"
+      },
+      {
+        "FieldName": "CuttableWidth/Unit",
+        "Value": "66"
+      },
+      {
+        "FieldName": "CuttableWidth/Unit UOM",
+        "Value": "Inches"
+      },
+      {
+        "FieldName": "Weight/Unit",
+        "Value": ""
+      },
+      {
+        "FieldName": "Weight/Unit UOM",
+        "Value": ""
+      },
+      {
+        "FieldName": "BeforeWashNetWeight",
+        "Value": "11.1"
+      },
+      {
+        "FieldName": "BeforeWashNetWeightUOM",
+        "Value": "OZ"
+      },
+      {
+        "FieldName": "AfterWashNetWeight",
+        "Value": "10.8"
+      },
+      {
+        "FieldName": "AfterWashNetWeightUOM",
+        "Value": "OZ"
+      },
+      {
+        "FieldName": "Repeat Height/Unit",
+        "Value": ""
+      },
+      {
+        "FieldName": "RepeatHeight/UnitUOM",
+        "Value": ""
+      },
+      {
+        "FieldName": "RepeatWidth/Unit",
+        "Value": ""
+      },
+      {
+        "FieldName": "RepeatWidth/UnitUOM",
+        "Value": ""
+      },
+      {
+        "FieldName": "Construction",
+        "Value": "10+10X7"
+      },
+      {
+        "FieldName": "Placement",
+        "Value": ""
+      }
+    ],
+    "subEntities": [
+      {
+        "subEntity": "MaterialFinish",
+        "fieldValues": [
+          {
+            "FieldName": "Finish",
+            "Value": ""
+          }
+        ]
+      }
+    ]
+  },
+  "materialYarn": {
+    "fieldValues": [
+      {
+        "FieldName": "YarnSize",
+        "Value": ""
+      },
+      {
+        "FieldName": "YarnSize-Fill",
+        "Value": ""
+      },
+      {
+        "FieldName": "YarnType",
+        "Value": ""
+      },
+      {
+        "FieldName": "YarnDyeingMethod",
+        "Value": ""
+      }
+    ],
+    "subEntities": []
+  },
+  "materialcare": []
+}
